@@ -2140,7 +2140,7 @@
         "STA-01",
         "FMT-01"
       ],
-      "statut": "validee",
+      "statut": "a-valider",
       "figma": "13:5"
     },
     {
@@ -2166,7 +2166,7 @@
         "STA-01",
         "FMT-01"
       ],
-      "statut": "validee",
+      "statut": "a-valider",
       "figma": "13:57"
     },
     {
@@ -2205,7 +2205,7 @@
         "STA-01",
         "FMT-01"
       ],
-      "statut": "validee",
+      "statut": "a-valider",
       "figma": "13:133"
     },
     {
@@ -2231,7 +2231,7 @@
         "STA-01",
         "FMT-02"
       ],
-      "statut": "validee",
+      "statut": "a-valider",
       "figma": "13:181"
     },
     {
@@ -2257,7 +2257,7 @@
         "STA-01",
         "FMT-02"
       ],
-      "statut": "validee",
+      "statut": "a-valider",
       "figma": "13:229"
     },
     {
@@ -2283,7 +2283,7 @@
         "STA-01",
         "FMT-02"
       ],
-      "statut": "validee",
+      "statut": "a-valider",
       "figma": "13:277"
     },
     {
@@ -2309,7 +2309,7 @@
         "STA-01",
         "FMT-04"
       ],
-      "statut": "validee",
+      "statut": "a-valider",
       "figma": "13:325"
     },
     {
@@ -2348,7 +2348,7 @@
         "STA-01",
         "FMT-03"
       ],
-      "statut": "validee",
+      "statut": "a-valider",
       "figma": "13:381"
     },
     {
@@ -2467,7 +2467,7 @@
         "STA-01",
         "FMT-02"
       ],
-      "statut": "validee",
+      "statut": "a-valider",
       "figma": "179:3562"
     },
     {
@@ -2480,7 +2480,7 @@
         "STA-01",
         "FMT-03"
       ],
-      "statut": "validee",
+      "statut": "a-valider",
       "figma": "179:3714"
     },
     {
@@ -2507,7 +2507,7 @@
         "STA-01",
         "FMT-04"
       ],
-      "statut": "validee",
+      "statut": "a-valider",
       "figma": "14:101"
     },
     {
