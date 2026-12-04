@@ -20,7 +20,7 @@ Manrope (interface et chiffres, 500 à 800), Geist Mono (ISIN, colonnes CSV, lib
 ## Mouvement
 Rapide (160 ms) pour les pressions, base (280 ms) pour les segments, lent (420 ms) pour les feuilles ; ressort pour les poignées. « Réduire les animations » : fondus courts, globe en 2D.
 
-## Direction aérée (proposition du 4 décembre 2026, à valider)
+## Direction aérée (acceptée le 5 décembre 2026)
 
 Le porteur de projet demande une interface plus aérée, inspirée de Revolut sans la copier (décision 0010, point 4). Échantillon sur la page Figma « Direction aérée · échantillon » : Accueil, Patrimoine, Budget, fiche action et offres, chacun à côté de son original.
 
@@ -34,7 +34,7 @@ Le porteur de projet demande une interface plus aérée, inspirée de Revolut sa
 | Budget | Montant avec variation, liste de 8 enveloppes | Montant sans variation, barre du mois, en-tête « Enveloppes » (Modifier, Nouvelle), 5 enveloppes puis « Voir les 8 enveloppes » |
 | Écrans longs | Contenu tassé dans 852 pt | Défilement, barre d'action ou d'onglets toujours au-dessus du contenu |
 
-Les nouvelles valeurs entrent dans `tokens.json` après l'accord du porteur, puis le reste du fichier est repris.
+Accord du porteur le 5 décembre. Aucune valeur nouvelle : les jetons existants (`space-5`, `space-8`, `space-3`, `space-4`) changent d'usage dans `tokens.json`. Appliqué aux 181 écrans de « Parcours iPhone » le même jour ; les autres formats, le web et le back-office suivent.
 
 ## Ce que LiVi ne montre jamais
 Bouton « Acheter » ou « Vendre », jauge de « suggestion », bandeau « recommandé », compte à rebours commercial, emoji.

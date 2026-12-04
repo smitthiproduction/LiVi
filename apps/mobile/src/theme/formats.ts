@@ -71,7 +71,7 @@ export function disposition(f: Fenetre): Disposition {
   }
   switch (classe) {
     case 'compacte':
-      return { navigation: 'onglets', largeurNavigation: 0, colonnes: 1, maitreDetail: false, globeCoteACote: false, margeLaterale: f.largeur < 360 ? 12 : 16 };
+      return { navigation: 'onglets', largeurNavigation: 0, colonnes: 1, maitreDetail: false, globeCoteACote: false, margeLaterale: f.largeur < 360 ? 12 : 20 };
     case 'moyenne':
       return { navigation: 'rail', largeurNavigation: 72, colonnes: 2, maitreDetail: true, globeCoteACote: false, margeLaterale: 24 };
     case 'etendue':
