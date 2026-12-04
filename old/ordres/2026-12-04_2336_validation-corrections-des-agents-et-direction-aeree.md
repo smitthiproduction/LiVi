@@ -37,4 +37,7 @@ Réponses aux questions (4 déc. 2026, 23 h 40) :
 
 ## Résultat
 
-_À compléter après livraison, le jour même : commits, fichiers créés ou modifiés, tests, écarts par rapport au plan._
+- Livré dans la nuit du 4 au 5 décembre, sur la branche `feat/validation-corrections-direction-aeree` (pull request vers `main`).
+- Figma : 112 étiquettes passées en « Validée » ; 31 boutons et 4 barres de navigation reliés ; 44 liens d'onglets vers MQ-277 et MQ-212 ; MQ-277 à MQ-285 créés ; MQ-212 repris ; 16 points de départ sur Parcours iPhone, 1 ajouté sur Web ; page « Direction aérée · échantillon » (cinq écrans).
+- Dépôt : décision 0010, `maquettes.json` (285 écrans : 193 validés, 9 à valider, 83 à faire), `navigation.md`, `direction-artistique.md`, `figma.md`, rapport `docs/design/rapports/2026-12-04-validation-corrections-direction-aeree.md`, CHANGELOG, journal, état du projet. 69 tests verts, docs cohérentes.
+- Écarts : la version Figma n'a pas pu être enregistrée (aucun navigateur joignable) ; captures en thèmes Clair et Pastel reportées à l'extension de la direction aérée ; feuilles du 4 décembre ouvertes par un fondu, sans animation intelligente.
