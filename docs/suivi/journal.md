@@ -2,6 +2,12 @@
 
 Une entrée par livraison ou décision, la plus récente en haut. Les ordres complets sont dans [`old/ordres/`](../../old/README.md).
 
+## 2026-12-04 — Validation des lots de novembre, corrections des agents et direction aérée
+- Ordre : [old/ordres/2026-12-04_2336_validation-corrections-des-agents-et-direction-aeree.md](../../old/ordres/2026-12-04_2336_validation-corrections-des-agents-et-direction-aeree.md). Choix du porteur à 23 h 40 : valider les 136 écrans, échantillon avant d'étendre la refonte, cinq onglets datés, offres à égalité en paiement annuel. Décision 0010.
+- Figma : 112 étiquettes passées en « Validée » (les autres l'étaient déjà) ; audit des liens du parcours iPhone (175 cadres) : 31 boutons et 4 barres de navigation reliés, 44 liens d'onglets dirigés vers MQ-277 et MQ-212 ; neuf écrans ajoutés (MQ-277 à MQ-285) ; étiquette de MQ-259 vérifiée ; page « Direction aérée · échantillon » (cinq écrans).
+- Rapport : `docs/design/rapports/2026-12-04-validation-corrections-direction-aeree.md`.
+- Inventaire : 285 écrans (193 validés, 9 à valider, 83 à faire).
+
 ## 2026-11-26 — Ajustements d'après les audits, jour 2, et rapport complet
 - Demande du porteur à 8 h 44 : faire le jour 2 le jour même. Reprise programmée du 27 novembre annulée.
 - Figma : MQ-224 et MQ-232 (offres web) ; MQ-270 et MQ-271 (assurance vie, bien) reliés depuis MQ-031 et la fiche d'Horizon Vie ; MQ-272 (enveloppe) ; MQ-273 (notifications du MVP) ; MQ-274 (article d'aide, état hors connexion) ; MQ-275 et MQ-276 (texte agrandi, lignes empilées, montant en variante « Texte agrandi ») ; espaces des nombres sur six pages après test des glyphes ; étiquettes de statut (17) et compteurs des pages ; MQ-265 et MQ-266 rangés en section 01. Trois thèmes contrôlés. Version « Ajustements d'après les audits, jour 2 ».

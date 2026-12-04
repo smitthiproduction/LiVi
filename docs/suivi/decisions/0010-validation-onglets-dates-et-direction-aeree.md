@@ -1,0 +1,20 @@
+# 0010 — Validation des lots de novembre, cinq onglets datés et direction aérée
+
+- Date : 2026-12-04
+- Statut : acceptée pour les points 1 à 3 (choix du porteur du 4 décembre, 23 h 40) ; point 4 proposé, à valider sur échantillon
+
+## Contexte
+Le rapport d'ajustement du 26 novembre (`docs/design/rapports/2026-11-26-ajustements-maquettes.md`) laissait 136 écrans « à valider » et 16 décisions au porteur. Le 4 décembre, le porteur valide les écrans et demande de reprendre toutes les corrections relevées par les agents, puis de retravailler le design pour une meilleure lisibilité, en s'inspirant de Revolut sans le copier, avec une interface plus aérée.
+
+Au catalogue, LiVi IA sort en octobre 2027 (IA-01 à IA-03, V1.5) et le module Marchés mondiaux en 2028 (MON-01 à MON-12, V2). Au lancement de juillet 2027, seuls la recherche dans le référentiel (REC-02, REC-08), les fiches d'actif (FIC-01) et le simulateur de seuil de revente (IA-07) relèvent de ces deux onglets.
+
+## Décision
+1. **Validation** : les 136 écrans « à valider » au 4 décembre passent en « validée ». Une version Figma est enregistrée. Un écran repris ensuite repasse « à valider ».
+2. **Cinq onglets datés** : la barre d'onglets garde Accueil, Patrimoine, Budget, Marchés, LiVi IA sur tous les formats (décision 0009). Au lancement, Marchés ouvre la recherche d'actifs et les fiches, et présente ce qui arrive avec sa date (filtres par classe et statistiques clés dès octobre 2027 ; Monde, globe, carte et découverte en 2028). LiVi IA présente l'offre Signature datée d'octobre 2027 et donne accès au simulateur de seuil de revente, disponible dès le lancement. Les dates sont réglées dans le back-office (BO-01) et retirées à la sortie.
+3. **Offres à égalité, paiement annuel** : Essentiel (gratuit), Plus (40 € par an) et Signature (150 € par an) restent trois cartes de même poids, un bouton chacune, sans mise en avant ni essai gratuit, sans formule mensuelle (décisions 0005 et 0009).
+4. **Direction aérée** (proposition) : marges latérales et espaces plus grands, lignes de liste plus hautes, moins d'éléments par écran et « Tout voir » pour le reste, titres de section plus lisibles, plancher de 13 pt pour les informations critiques. Elle est d'abord dessinée sur cinq écrans (Accueil, Patrimoine, Budget, fiche d'un actif, offres), à côté de l'existant, puis étendue à tout le fichier après accord du porteur. Les nouvelles valeurs entrent dans `tokens.json` à ce moment-là seulement.
+
+## Conséquences
+- Maquettes : statuts mis à jour dans `docs/design/maquettes.json` et dans les cadres Figma ; nouvel écran Marchés daté ; LiVi IA (MQ-212) relu ; échantillon de la direction aérée sur une page dédiée du fichier.
+- Les reportés du rapport du 26 novembre sont traités par priorité, avec les liens du prototype et les écrans manquants.
+- Restent au porteur : limite de connexions (C22), ce que compte la limite d'Essentiel (N-002), séparation du pro et du perso sans l'option Société, avis RGPD sur la contribution, calendrier, financement, positionnement et visibilité du dépôt.

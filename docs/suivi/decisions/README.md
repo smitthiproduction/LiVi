@@ -13,3 +13,4 @@ Une décision structurante = un fichier `NNNN-titre.md` (contexte, décision, co
 | [0007](0007-notifications-au-mvp-et-rail.md) | Centre de notifications au MVP et accueil sur tous les formats | 2026-11-19 | Acceptée |
 | [0009](0009-offres-datees-et-navigation-unique.md) | Offres datées, parcours d'achat complet et navigation unique | 2026-11-26 | Acceptée |
 | [0008](0008-sources-de-cours-et-meilleur-prix.md) | Sources de cours au choix, meilleur prix et registre des identifiants | 2026-11-26 | Acceptée |
+| [0010](0010-validation-onglets-dates-et-direction-aeree.md) | Validation des lots de novembre, cinq onglets datés et direction aérée | 2026-12-04 | Acceptée (point 4 à valider sur échantillon) |
