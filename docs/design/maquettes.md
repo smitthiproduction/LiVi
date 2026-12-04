@@ -8,8 +8,8 @@ Source de vérité : `docs/design/maquettes.json`. Fichier Figma : https://www.f
 |---|---|
 | À concevoir | 83 |
 | En cours | 0 |
-| À valider | 17 |
-| Validée | 185 |
+| À valider | 28 |
+| Validée | 174 |
 
 ## Formats
 
@@ -261,23 +261,23 @@ Source de vérité : `docs/design/maquettes.json`. Fichier Figma : https://www.f
 
 | ID | Écran | Format | État | Fonctionnalités | Priorité | Statut | Figma |
 |---|---|---|---|---|---|---|---|
-| MQ-125 | Accueil : patrimoine net | iPhone SE | nominal | STA-01, FMT-01 | MVP (juil. 2027) | Validée | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=13-5) |
+| MQ-125 | Accueil : patrimoine net | iPhone SE | nominal | STA-01, FMT-01 | MVP (juil. 2027) | À valider | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=13-5) |
 | MQ-126 | Fiche action : aperçu | iPhone SE | nominal | FIC-01, FMT-01 | MVP (juil. 2027) | À concevoir | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=13-31) |
-| MQ-127 | Accueil : patrimoine net | iPhone Pro Max | nominal | STA-01, FMT-01 | MVP (juil. 2027) | Validée | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=13-57) |
+| MQ-127 | Accueil : patrimoine net | iPhone Pro Max | nominal | STA-01, FMT-01 | MVP (juil. 2027) | À valider | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=13-57) |
 | MQ-128 | Patrimoine : vue d'ensemble | iPhone Pro Max | nominal | PAT-01, FMT-01 | MVP (juil. 2027) | À concevoir | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=13-83) |
 | MQ-129 | Se connecter avec Google | Samsung Galaxy S | nominal | USR-02, FMT-01 | MVP (juil. 2027) | À concevoir | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=13-109) |
-| MQ-130 | Accueil : patrimoine net | Samsung Galaxy S | nominal | STA-01, FMT-01 | MVP (juil. 2027) | Validée | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=13-133) |
+| MQ-130 | Accueil : patrimoine net | Samsung Galaxy S | nominal | STA-01, FMT-01 | MVP (juil. 2027) | À valider | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=13-133) |
 | MQ-131 | Budget du mois | Samsung Galaxy S | nominal | BUD-04, FMT-01 | MVP (juil. 2027) | À concevoir | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=13-157) |
-| MQ-132 | Accueil : patrimoine net | Galaxy Z Fold plié (écran externe) | nominal | STA-01, FMT-02 | MVP (juil. 2027) | Validée | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=13-181) |
+| MQ-132 | Accueil : patrimoine net | Galaxy Z Fold plié (écran externe) | nominal | STA-01, FMT-02 | MVP (juil. 2027) | À valider | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=13-181) |
 | MQ-133 | Fiche action : aperçu | Galaxy Z Fold plié (écran externe) | nominal | FIC-01, FMT-02 | MVP (juil. 2027) | À concevoir | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=13-205) |
-| MQ-134 | Accueil : patrimoine net | Pliable format passeport (type Pixel Fold plié) | nominal | STA-01, FMT-02 | MVP (juil. 2027) | Validée | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=13-229) |
+| MQ-134 | Accueil : patrimoine net | Pliable format passeport (type Pixel Fold plié) | nominal | STA-01, FMT-02 | MVP (juil. 2027) | À valider | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=13-229) |
 | MQ-135 | Fiche action : graphique | Pliable format passeport (type Pixel Fold plié) | nominal | FIC-02, FMT-02 | V1.5 (oct. 2027) | À concevoir | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=13-253) |
-| MQ-136 | Accueil : patrimoine net | Galaxy Z Flip (écran intérieur) | nominal | STA-01, FMT-02 | MVP (juil. 2027) | Validée | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=13-277) |
+| MQ-136 | Accueil : patrimoine net | Galaxy Z Flip (écran intérieur) | nominal | STA-01, FMT-02 | MVP (juil. 2027) | À valider | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=13-277) |
 | MQ-137 | Budget : opérations | Galaxy Z Flip (écran intérieur) | nominal | GES-09, FMT-02 | MVP (juil. 2027) | À concevoir | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=13-301) |
-| MQ-138 | Accueil : patrimoine net | Web mobile | nominal | STA-01, FMT-04 | MVP (juil. 2027) | Validée | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=13-325) |
+| MQ-138 | Accueil : patrimoine net | Web mobile | nominal | STA-01, FMT-04 | MVP (juil. 2027) | À valider | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=13-325) |
 | MQ-139 | Patrimoine : maître-détail | iPad 11 pouces portrait | nominal | PAT-01, FMT-03 | MVP (juil. 2027) | À concevoir | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=13-333) |
 | MQ-140 | Budget : maître-détail | iPad 11 pouces portrait | nominal | BUD-04, FMT-03 | MVP (juil. 2027) | À concevoir | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=13-357) |
-| MQ-141 | Accueil : tableau de bord | iPad 11 pouces paysage | nominal | STA-01, FMT-03 | MVP (juil. 2027) | Validée | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=13-381) |
+| MQ-141 | Accueil : tableau de bord | iPad 11 pouces paysage | nominal | STA-01, FMT-03 | MVP (juil. 2027) | À valider | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=13-381) |
 | MQ-142 | Marchés : globe et panneau côte à côte | iPad 11 pouces paysage | nominal | MON-01, FMT-03 | V1.5 (oct. 2027) | À concevoir | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=13-405) |
 | MQ-143 | Graphique : périodes multiples | iPad 11 pouces paysage | nominal | FIC-05, FMT-03 | V1.5 (oct. 2027) | À concevoir | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=13-429) |
 | MQ-144 | LiVi IA : consignes | iPad 11 pouces paysage | nominal | IA-08, FMT-03 | V1.5 (oct. 2027) | À concevoir | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=13-453) |
@@ -286,8 +286,8 @@ Source de vérité : `docs/design/maquettes.json`. Fichier Figma : https://www.f
 | MQ-147 | Posture table : graphique | Galaxy Z Fold déplié | nominal | FIC-02, FMT-02 | V1.5 (oct. 2027) | À concevoir | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=13-525) |
 | MQ-233 | Mes établissements : maître-détail | iPad 11 pouces portrait | nominal | CPT-11, CPT-08, FMT-03 | MVP (juil. 2027) | À concevoir | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=154-11361) |
 | MQ-234 | Ajouter un établissement (feuille) | iPad 11 pouces portrait | nominal | CPT-11, CPT-06, FMT-03 | MVP (juil. 2027) | À concevoir | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=154-11385) |
-| MQ-246 | Accueil : patrimoine net | Galaxy Z Fold déplié | nominal | STA-01, FMT-02 | MVP (juil. 2027) | Validée | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=179-3562) |
-| MQ-247 | Accueil : patrimoine net | iPad 11 pouces portrait | nominal | STA-01, FMT-03 | MVP (juil. 2027) | Validée | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=179-3714) |
+| MQ-246 | Accueil : patrimoine net | Galaxy Z Fold déplié | nominal | STA-01, FMT-02 | MVP (juil. 2027) | À valider | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=179-3562) |
+| MQ-247 | Accueil : patrimoine net | iPad 11 pouces portrait | nominal | STA-01, FMT-03 | MVP (juil. 2027) | À valider | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=179-3714) |
 | MQ-260 | Fiche action : lieux de cotation et courtiers | iPad 11 pouces portrait | nominal | FIC-13, FIC-12 | V1.5 (oct. 2027) | Validée | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=217-1142) |
 | MQ-262 | Source des cours | iPad 11 pouces portrait | nominal | FIC-14 | V1.5 (oct. 2027) | Validée | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=217-1472) |
 
@@ -296,7 +296,7 @@ Source de vérité : `docs/design/maquettes.json`. Fichier Figma : https://www.f
 | ID | Écran | Format | État | Fonctionnalités | Priorité | Statut | Figma |
 |---|---|---|---|---|---|---|---|
 | MQ-148 | Se connecter | Web bureau | nominal | USR-01, USR-02, USR-03 | MVP (juil. 2027) | À concevoir | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=14-5) |
-| MQ-149 | Accueil | Web bureau | nominal | STA-01, FMT-04 | MVP (juil. 2027) | Validée | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=14-101) |
+| MQ-149 | Accueil | Web bureau | nominal | STA-01, FMT-04 | MVP (juil. 2027) | À valider | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=14-101) |
 | MQ-150 | Patrimoine | Web bureau | nominal | PAT-01, ANA-01 | MVP (juil. 2027) | À concevoir | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=14-168) |
 | MQ-151 | Patrimoine : classe Actions | Web bureau | nominal | PAT-02, FIC-01 | MVP (juil. 2027) | À concevoir | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=14-235) |
 | MQ-152 | Prêts et dettes | Web bureau | nominal | PAT-06 | MVP (juil. 2027) | À concevoir | [ouvrir](https://www.figma.com/design/cR7EtAZKpKCkgOoEqcJ8Wq?node-id=14-302) |

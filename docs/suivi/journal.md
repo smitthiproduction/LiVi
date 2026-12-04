@@ -2,6 +2,11 @@
 
 Une entrée par livraison ou décision, la plus récente en haut. Les ordres complets sont dans [`old/ordres/`](../../old/README.md).
 
+## 2026-12-05 — Direction aérée sur les autres formats, le web et le back-office
+- Demande du porteur à 0 h 33 : « commence, vas-y ».
+- Figma : page 10 (12 cadres conçus, dont 10 accueils restructurés), page 11 (8 cadres conçus, carte « Évolution » sur l'accueil web), page 12 (MQ-256). Les cadres « à concevoir » ne sont pas touchés : ils seront dessinés directement selon la règle.
+- Inventaire : 285 écrans (174 validés, 28 à valider, 83 à faire).
+
 ## 2026-12-05 — Direction aérée acceptée et étendue
 - Accord du porteur sur l'échantillon (0 h 11) : « J'ai regardé les modifications, c'est davantage mieux ». Décision 0010, point 4 acceptée.
 - Figma, page « Parcours iPhone » : 181 écrans repris (MQ-061, en paysage, n'a pas de contenu à reprendre) ; 110 écrans défilent désormais, barres fixes ancrées ; 162 zones de 44 pt recalées sur leur cible, 23 laissées en place faute de cible identifiable ; titres de section en phrase et en `Interface/title-3` (126 libellés différents). Accueil et budget restructurés comme l'échantillon ; 8 écrans repassés « à valider ».
