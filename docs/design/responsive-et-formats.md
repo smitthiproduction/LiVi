@@ -18,7 +18,7 @@ Ces seuils reprennent les classes de taille Android (Material 3) et corresponden
 
 | Format | Repère | Adaptation |
 |---|---|---|
-| Téléphone | Plus petit côté < 428 pt (iPhone SE à iPhone standard, Samsung compacts) | Une colonne, marges 16 pt (12 pt sous 360 pt) |
+| Téléphone | Plus petit côté < 428 pt (iPhone SE à iPhone standard, Samsung compacts) | Une colonne, marges 20 pt (12 pt sous 360 pt), 32 pt entre les sections (décision 0010) |
 | Téléphone grand | Plus petit côté ≥ 428 pt (iPhone Pro Max, Galaxy Ultra) | Une colonne, cartes plus aérées |
 | Pliable, écran externe étroit | Rapport ≥ 2,3 et plus petit côté < 380 pt (type Galaxy Z Fold plié) | Une colonne dense, montants abrégés si nécessaire, pastilles défilantes |
 | Pliable, format passeport | Écran externe large, rapport < 2,05, plus petit côté 380 – 600 pt (type Pixel Fold, OnePlus Open pliés) | Une colonne confortable, graphiques plus larges |

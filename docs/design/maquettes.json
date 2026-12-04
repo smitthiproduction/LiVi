@@ -339,7 +339,7 @@
         "CPT-02",
         "GES-07"
       ],
-      "statut": "validee",
+      "statut": "a-valider",
       "figma": "9:135"
     },
     {
@@ -589,7 +589,7 @@
         "STA-01",
         "PAT-01"
       ],
-      "statut": "validee",
+      "statut": "a-valider",
       "figma": "9:5"
     },
     {
@@ -613,7 +613,7 @@
       "fonctionnalites": [
         "SEC-07"
       ],
-      "statut": "validee",
+      "statut": "a-valider",
       "figma": "9:83"
     },
     {
@@ -625,7 +625,7 @@
       "fonctionnalites": [
         "CPT-08"
       ],
-      "statut": "validee",
+      "statut": "a-valider",
       "figma": "9:109"
     },
     {
@@ -638,7 +638,7 @@
         "USR-12",
         "STA-01"
       ],
-      "statut": "validee",
+      "statut": "a-valider",
       "figma": "166:8694"
     },
     {
@@ -663,7 +663,7 @@
         "CPT-08",
         "STA-01"
       ],
-      "statut": "validee",
+      "statut": "a-valider",
       "figma": "166:8905"
     },
     {
@@ -1338,7 +1338,7 @@
       "fonctionnalites": [
         "BUD-04"
       ],
-      "statut": "validee",
+      "statut": "a-valider",
       "figma": "11:320"
     },
     {
@@ -3592,7 +3592,7 @@
       "fonctionnalites": [
         "BUD-04"
       ],
-      "statut": "validee",
+      "statut": "a-valider",
       "figma": "243:10556"
     },
     {

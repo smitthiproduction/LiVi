@@ -32,6 +32,8 @@ test('tablettes et bureau', () => {
 test('disposition selon la largeur et la posture', () => {
   assert.equal(disposition({ largeur: 393, hauteur: 852, plateforme: 'ios' }).navigation, 'onglets');
   assert.equal(disposition({ largeur: 320, hauteur: 568, plateforme: 'ios' }).margeLaterale, 12);
+  // Direction aérée (décision 0010) : marge de 20 pt sur iPhone.
+  assert.equal(disposition({ largeur: 393, hauteur: 852, plateforme: 'ios' }).margeLaterale, 20);
   const ipad = disposition({ largeur: 1024, hauteur: 1366, plateforme: 'ios' });
   assert.equal(ipad.navigation, 'barre-laterale');
   assert.equal(ipad.maitreDetail, true);

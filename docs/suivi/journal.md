@@ -2,6 +2,12 @@
 
 Une entrée par livraison ou décision, la plus récente en haut. Les ordres complets sont dans [`old/ordres/`](../../old/README.md).
 
+## 2026-12-05 — Direction aérée acceptée et étendue
+- Accord du porteur sur l'échantillon (0 h 11) : « J'ai regardé les modifications, c'est davantage mieux ». Décision 0010, point 4 acceptée.
+- Figma, page « Parcours iPhone » : 181 écrans repris (MQ-061, en paysage, n'a pas de contenu à reprendre) ; 110 écrans défilent désormais, barres fixes ancrées ; 162 zones de 44 pt recalées sur leur cible, 23 laissées en place faute de cible identifiable ; titres de section en phrase et en `Interface/title-3` (126 libellés différents). Accueil et budget restructurés comme l'échantillon ; 8 écrans repassés « à valider ».
+- Code : `apps/mobile` (marge 20 pt sur iPhone, 32 pt entre les sections, test), `apps/web` (petite largeur), usages des jetons d'espacement.
+- Inventaire : 285 écrans (185 validés, 17 à valider, 83 à faire).
+
 ## 2026-12-04 — Validation des lots de novembre, corrections des agents et direction aérée
 - Ordre : [old/ordres/2026-12-04_2336_validation-corrections-des-agents-et-direction-aeree.md](../../old/ordres/2026-12-04_2336_validation-corrections-des-agents-et-direction-aeree.md). Choix du porteur à 23 h 40 : valider les 136 écrans, échantillon avant d'étendre la refonte, cinq onglets datés, offres à égalité en paiement annuel. Décision 0010.
 - Figma : 112 étiquettes passées en « Validée » (les autres l'étaient déjà) ; audit des liens du parcours iPhone (175 cadres) : 31 boutons et 4 barres de navigation reliés, 44 liens d'onglets dirigés vers MQ-277 et MQ-212 ; neuf écrans ajoutés (MQ-277 à MQ-285) ; étiquette de MQ-259 vérifiée ; page « Direction aérée · échantillon » (cinq écrans).
