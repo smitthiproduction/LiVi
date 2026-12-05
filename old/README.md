@@ -53,3 +53,4 @@ L'heure est connue à partir de l'ordre du 6 novembre 2026 à 21 h 18 ; pour les
 | 2026-11-26 | [Relance des tests UX de Michel et Nadia](ordres/2026-11-26_0755_relance-des-tests-ux-de-michel-et-nadia.md) | 2 fichier(s) archivé(s) |
 | 2026-11-26 | [Ajustements des maquettes d'après les audits et rapport complet](ordres/2026-11-26_0807_ajustements-des-maquettes-d-apres-les-audits-et-rapport-comp.md) | 6 fichier(s) archivé(s) |
 | 2026-12-04 | [Validation, corrections des agents et direction aérée](ordres/2026-12-04_2336_validation-corrections-des-agents-et-direction-aeree.md) | 3 fichier(s) archivé(s) |
+| 2026-12-05 | [Dessiner les écrans restants des autres formats, du web et du back-office](ordres/2026-12-05_1354_dessiner-les-ecrans-restants-des-autres-formats-du-web-et-du.md) | 1 fichier(s) archivé(s) |

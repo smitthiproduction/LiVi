@@ -2,6 +2,13 @@
 
 Une entrée par livraison ou décision, la plus récente en haut. Les ordres complets sont dans [`old/ordres/`](../../old/README.md).
 
+## 2026-12-05 — Écrans restants des autres formats, du web et du back-office
+- Ordre : [old/ordres/2026-12-05_1354_dessiner-les-ecrans-restants-des-autres-formats-du-web-et-du.md](../../old/ordres/2026-12-05_1354_dessiner-les-ecrans-restants-des-autres-formats-du-web-et-du.md). Accord du porteur à 13 h 51 : « ok vas y ».
+- Figma : 82 cadres dessinés (page 10 : 17, page 11 : 40, page 12 : 25 dont MQ-213 créé), étiquettes « à valider » ; étiquette « Validée » ajoutée sur MQ-256 ; rangées réalignées sur les trois pages. Chiffres alignés sur les données fictives communes après une première passe qui s'en écartait (établissements, prêts, budget, consignes, séance du 13 nov.).
+- Contrôles : aucun cadre « à concevoir », aucun mot interdit ni point d'exclamation, aucun texte écrasé, aucun contenu sous une barre d'onglets ; thèmes Clair et Pastel vérifiés par sondage.
+- Dépôt : `scripts/figma/bibliotheque-maquettes.js` (code de construction, identique à celui enregistré dans le fichier).
+- Rapport : `docs/design/rapports/2026-12-05-ecrans-restants.md`. Inventaire : 285 écrans (174 validés, 110 à valider, 1 à faire).
+
 ## 2026-12-05 — Direction aérée sur les autres formats, le web et le back-office
 - Demande du porteur à 0 h 33 : « commence, vas-y ».
 - Figma : page 10 (12 cadres conçus, dont 10 accueils restructurés), page 11 (8 cadres conçus, carte « Évolution » sur l'accueil web), page 12 (MQ-256). Les cadres « à concevoir » ne sont pas touchés : ils seront dessinés directement selon la règle.

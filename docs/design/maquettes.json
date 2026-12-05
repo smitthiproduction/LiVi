@@ -2153,7 +2153,7 @@
         "FIC-01",
         "FMT-01"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "13:31"
     },
     {
@@ -2179,7 +2179,7 @@
         "PAT-01",
         "FMT-01"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "13:83"
     },
     {
@@ -2192,7 +2192,7 @@
         "USR-02",
         "FMT-01"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "13:109"
     },
     {
@@ -2218,7 +2218,7 @@
         "BUD-04",
         "FMT-01"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "13:157"
     },
     {
@@ -2244,7 +2244,7 @@
         "FIC-01",
         "FMT-02"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "13:205"
     },
     {
@@ -2270,7 +2270,7 @@
         "FIC-02",
         "FMT-02"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "13:253"
     },
     {
@@ -2296,7 +2296,7 @@
         "GES-09",
         "FMT-02"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "13:301"
     },
     {
@@ -2322,7 +2322,7 @@
         "PAT-01",
         "FMT-03"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "13:333"
     },
     {
@@ -2335,7 +2335,7 @@
         "BUD-04",
         "FMT-03"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "13:357"
     },
     {
@@ -2361,7 +2361,7 @@
         "MON-01",
         "FMT-03"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "13:405"
     },
     {
@@ -2374,7 +2374,7 @@
         "FIC-05",
         "FMT-03"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "13:429"
     },
     {
@@ -2387,7 +2387,7 @@
         "IA-08",
         "FMT-03"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "13:453"
     },
     {
@@ -2400,7 +2400,7 @@
         "PAT-01",
         "FMT-02"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "13:477"
     },
     {
@@ -2413,7 +2413,7 @@
         "MON-01",
         "FMT-02"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "13:501"
     },
     {
@@ -2426,7 +2426,7 @@
         "FIC-02",
         "FMT-02"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "13:525"
     },
     {
@@ -2440,7 +2440,7 @@
         "CPT-08",
         "FMT-03"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "154:11361"
     },
     {
@@ -2454,7 +2454,7 @@
         "CPT-06",
         "FMT-03"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "154:11385"
     },
     {
@@ -2494,7 +2494,7 @@
         "USR-02",
         "USR-03"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "14:5"
     },
     {
@@ -2520,7 +2520,7 @@
         "PAT-01",
         "ANA-01"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "14:168"
     },
     {
@@ -2533,7 +2533,7 @@
         "PAT-02",
         "FIC-01"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "14:235"
     },
     {
@@ -2545,7 +2545,7 @@
       "fonctionnalites": [
         "PAT-06"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "14:302"
     },
     {
@@ -2558,7 +2558,7 @@
         "CPT-08",
         "CPT-11"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "14:369"
     },
     {
@@ -2572,7 +2572,7 @@
         "CPT-03",
         "CPT-12"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "14:436"
     },
     {
@@ -2585,7 +2585,7 @@
         "CPT-03",
         "CPT-12"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "14:503"
     },
     {
@@ -2598,7 +2598,7 @@
         "CPT-03",
         "CPT-04"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "14:570"
     },
     {
@@ -2611,7 +2611,7 @@
         "CPT-05",
         "CPT-12"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "14:637"
     },
     {
@@ -2624,7 +2624,7 @@
         "BUD-04",
         "STA-02"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "14:704"
     },
     {
@@ -2636,7 +2636,7 @@
       "fonctionnalites": [
         "BUD-03"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "14:771"
     },
     {
@@ -2648,7 +2648,7 @@
       "fonctionnalites": [
         "BUD-07"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "14:838"
     },
     {
@@ -2661,7 +2661,7 @@
         "FIC-01",
         "FIC-07"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "14:905"
     },
     {
@@ -2673,7 +2673,7 @@
       "fonctionnalites": [
         "FIC-08"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "14:972"
     },
     {
@@ -2686,7 +2686,7 @@
         "FIC-01",
         "ANA-02"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "14:1039"
     },
     {
@@ -2698,7 +2698,7 @@
       "fonctionnalites": [
         "FIC-01"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "14:1106"
     },
     {
@@ -2710,7 +2710,7 @@
       "fonctionnalites": [
         "FIC-11"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "14:1173"
     },
     {
@@ -2722,7 +2722,7 @@
       "fonctionnalites": [
         "FIC-05"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "14:1240"
     },
     {
@@ -2735,7 +2735,7 @@
         "FIC-03",
         "FIC-04"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "14:1307"
     },
     {
@@ -2749,7 +2749,7 @@
         "MON-04",
         "MON-05"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "14:1374"
     },
     {
@@ -2762,7 +2762,7 @@
         "MON-02",
         "MON-09"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "14:1441"
     },
     {
@@ -2776,7 +2776,7 @@
         "MON-06",
         "MON-07"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "14:1508"
     },
     {
@@ -2790,7 +2790,7 @@
         "REC-02",
         "REC-08"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "14:1575"
     },
     {
@@ -2803,7 +2803,7 @@
         "REC-04",
         "REC-03"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "14:1642"
     },
     {
@@ -2817,7 +2817,7 @@
         "ANA-02",
         "ANA-03"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "14:1709"
     },
     {
@@ -2832,7 +2832,7 @@
         "ANA-06",
         "ANA-07"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "14:1776"
     },
     {
@@ -2845,7 +2845,7 @@
         "STA-03",
         "STA-04"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "14:1843"
     },
     {
@@ -2860,7 +2860,7 @@
         "FIS-03",
         "FIS-04"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "14:1910"
     },
     {
@@ -2875,7 +2875,7 @@
         "SOC-01",
         "SOC-02"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "14:1977"
     },
     {
@@ -2888,7 +2888,7 @@
         "B2B-01",
         "B2B-02"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "14:2044"
     },
     {
@@ -2901,7 +2901,7 @@
         "IA-02",
         "IA-09"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "14:2111"
     },
     {
@@ -2915,7 +2915,7 @@
         "SEC-03",
         "PAT-09"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "14:2178"
     },
     {
@@ -2942,7 +2942,7 @@
         "CPT-06",
         "CPT-02"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "154:10491"
     },
     {
@@ -2954,7 +2954,7 @@
       "fonctionnalites": [
         "CPT-11"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "154:10558"
     },
     {
@@ -2967,7 +2967,7 @@
         "CPT-11",
         "CPT-08"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "154:10625"
     },
     {
@@ -2980,7 +2980,7 @@
         "CPT-06",
         "SEC-04"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "154:10692"
     },
     {
@@ -2993,7 +2993,7 @@
         "CPT-03",
         "BUD-04"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "154:10759"
     },
     {
@@ -3006,7 +3006,7 @@
         "IA-01",
         "USR-11"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "154:10826"
     },
     {
@@ -3018,7 +3018,7 @@
       "fonctionnalites": [
         "USR-09"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "154:10893"
     },
     {
@@ -3043,7 +3043,7 @@
       "fonctionnalites": [
         "USR-12"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "166:11759"
     },
     {
@@ -3056,7 +3056,7 @@
         "BO-12",
         "BO-23"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "15:5"
     },
     {
@@ -3068,7 +3068,7 @@
       "fonctionnalites": [
         "BO-08"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "15:55"
     },
     {
@@ -3081,7 +3081,7 @@
         "BO-01",
         "BO-10"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "15:105"
     },
     {
@@ -3093,7 +3093,7 @@
       "fonctionnalites": [
         "BO-20"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "15:155"
     },
     {
@@ -3106,7 +3106,7 @@
         "BO-21",
         "BO-22"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "15:205"
     },
     {
@@ -3118,7 +3118,7 @@
       "fonctionnalites": [
         "BO-15"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "15:255"
     },
     {
@@ -3130,7 +3130,7 @@
       "fonctionnalites": [
         "BO-17"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "15:305"
     },
     {
@@ -3142,7 +3142,7 @@
       "fonctionnalites": [
         "BO-19"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "15:355"
     },
     {
@@ -3155,7 +3155,7 @@
         "BO-16",
         "BO-13"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "15:405"
     },
     {
@@ -3167,7 +3167,7 @@
       "fonctionnalites": [
         "BO-18"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "15:455"
     },
     {
@@ -3179,7 +3179,7 @@
       "fonctionnalites": [
         "BO-03"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "15:505"
     },
     {
@@ -3192,7 +3192,7 @@
         "BO-04",
         "BO-05"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "15:555"
     },
     {
@@ -3205,7 +3205,7 @@
         "BO-26",
         "BO-07"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "15:605"
     },
     {
@@ -3217,7 +3217,7 @@
       "fonctionnalites": [
         "BO-25"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "15:655"
     },
     {
@@ -3229,7 +3229,7 @@
       "fonctionnalites": [
         "BO-06"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "15:705"
     },
     {
@@ -3241,7 +3241,7 @@
       "fonctionnalites": [
         "BO-02"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "15:755"
     },
     {
@@ -3253,7 +3253,7 @@
       "fonctionnalites": [
         "BO-11"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "15:805"
     },
     {
@@ -3266,7 +3266,7 @@
         "BO-27",
         "BO-09"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "15:855"
     },
     {
@@ -3279,7 +3279,7 @@
         "BO-12",
         "BO-24"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "15:905"
     },
     {
@@ -3292,7 +3292,7 @@
         "BO-13",
         "BO-14"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "15:955"
     },
     {
@@ -3304,8 +3304,8 @@
       "fonctionnalites": [
         "BO-28"
       ],
-      "statut": "a-faire",
-      "figma": null
+      "statut": "a-valider",
+      "figma": "308:238"
     },
     {
       "id": "MQ-235",
@@ -3317,7 +3317,7 @@
         "PAT-04",
         "FIS-05"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "154:11409"
     },
     {
@@ -3329,7 +3329,7 @@
       "fonctionnalites": [
         "BO-29"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "166:9190"
     },
     {
@@ -3342,7 +3342,7 @@
         "BO-29",
         "USR-12"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "166:9240"
     },
     {
@@ -3354,7 +3354,7 @@
       "fonctionnalites": [
         "BO-29"
       ],
-      "statut": "a-faire",
+      "statut": "a-valider",
       "figma": "166:9290"
     },
     {
