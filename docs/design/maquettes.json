@@ -351,7 +351,7 @@
       "fonctionnalites": [
         "CPT-06"
       ],
-      "statut": "validee",
+      "statut": "a-valider",
       "figma": "9:317"
     },
     {
@@ -363,7 +363,7 @@
       "fonctionnalites": [
         "CPT-11"
       ],
-      "statut": "validee",
+      "statut": "a-valider",
       "figma": "109:167"
     },
     {
@@ -375,7 +375,7 @@
       "fonctionnalites": [
         "CPT-06"
       ],
-      "statut": "validee",
+      "statut": "a-valider",
       "figma": "109:201"
     },
     {
@@ -388,7 +388,7 @@
         "SEC-04",
         "CPT-06"
       ],
-      "statut": "validee",
+      "statut": "a-valider",
       "figma": "129:7940"
     },
     {
@@ -650,7 +650,7 @@
       "fonctionnalites": [
         "USR-12"
       ],
-      "statut": "validee",
+      "statut": "a-valider",
       "figma": "166:8822"
     },
     {
@@ -765,7 +765,7 @@
         "PAT-01",
         "ANA-01"
       ],
-      "statut": "validee",
+      "statut": "a-valider",
       "figma": "10:5"
     },
     {
@@ -778,7 +778,7 @@
         "PAT-01",
         "ANA-01"
       ],
-      "statut": "validee",
+      "statut": "a-valider",
       "figma": "129:7770"
     },
     {
@@ -790,7 +790,7 @@
       "fonctionnalites": [
         "PAT-01"
       ],
-      "statut": "validee",
+      "statut": "a-valider",
       "figma": "109:441"
     },
     {
@@ -915,7 +915,7 @@
         "PAT-02",
         "PAT-03"
       ],
-      "statut": "validee",
+      "statut": "a-valider",
       "figma": "10:213"
     },
     {
@@ -1035,7 +1035,7 @@
       "fonctionnalites": [
         "ANA-02"
       ],
-      "statut": "validee",
+      "statut": "a-valider",
       "figma": "10:447"
     },
     {
@@ -1778,7 +1778,7 @@
       "fonctionnalites": [
         "IA-08"
       ],
-      "statut": "validee",
+      "statut": "a-valider",
       "figma": "7:5"
     },
     {
@@ -1839,7 +1839,7 @@
       "fonctionnalites": [
         "IA-09"
       ],
-      "statut": "validee",
+      "statut": "a-valider",
       "figma": "7:135"
     },
     {
@@ -1912,7 +1912,7 @@
         "SEC-04",
         "SEC-08"
       ],
-      "statut": "validee",
+      "statut": "a-valider",
       "figma": "129:8025"
     },
     {
@@ -2004,7 +2004,7 @@
         "SEC-02",
         "SEC-03"
       ],
-      "statut": "validee",
+      "statut": "a-valider",
       "figma": "8:343"
     },
     {
@@ -2042,7 +2042,7 @@
         "USR-09",
         "USR-12"
       ],
-      "statut": "validee",
+      "statut": "a-valider",
       "figma": "176:9139"
     },
     {
@@ -3495,7 +3495,7 @@
         "USR-14",
         "CPT-06"
       ],
-      "statut": "validee",
+      "statut": "a-valider",
       "figma": "232:9912"
     },
     {

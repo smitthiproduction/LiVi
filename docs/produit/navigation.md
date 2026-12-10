@@ -28,7 +28,7 @@ Saisie à la main : depuis « Nouveau compte » (MQ-031), la tuile Assurance vie
 - Une fonction qui attend un avis juridique (ordre préparé chez le courtier) peut être montrée en aperçu, avec la mention « non disponible, soumis à l'avis juridique ».
 - Doublons d'import : présentés un par un ; écarter la sélection ou tous les doublons.
 - Le nouvel utilisateur voit les états vides de Patrimoine et de Budget ; le budget proposé arrive après le premier import.
-- Sous le montant de l'accueil, la fraîcheur dit combien de valeurs sont anciennes (« 1 valeur ancienne ») ; un toucher ouvre Mes établissements.
+- Sous le montant de l'accueil, la fraîcheur dit combien de valeurs sont anciennes, selon le délai de chaque méthode (« 2 valeurs anciennes », décision 0011) ; un toucher ouvre Mes établissements.
 - Bandeau de l'accueil : un seul visible, sous l'en-tête, par priorité maintenance, incident, alerte de compte, annonce. Les annonces viennent de l'éditeur promotionnel (BO-29) ; leur fiche s'ouvre en feuille, au plus une fois par ouverture de l'app, jamais au premier lancement ni par-dessus une maintenance ou une alerte, et reste consultable dans les notifications.
 - Hors ligne : bandeau « Hors ligne » et dernières valeurs connues avec leur date, jamais de zéro.
 

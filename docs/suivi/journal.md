@@ -2,6 +2,12 @@
 
 Une entrée par livraison ou décision, la plus récente en haut. Les ordres complets sont dans [`old/ordres/`](../../old/README.md).
 
+## 2026-12-10 — Décision 0011 et corrections du lot du 5 décembre
+- Ordre : [old/ordres/2026-12-10_1552_corriger-le-lot-du-5-decembre-apres-debat-sur-les-decisions.md](../../old/ordres/2026-12-10_1552_corriger-le-lot-du-5-decembre-apres-debat-sur-les-decisions.md). Débat en trois séries de questions ; remarque du porteur à 15 h 58 : données des actifs sur le téléphone, sauvegarde chiffrée possible sur un cloud externe.
+- Décision 0011 : données des actifs sur l'appareil ; sauvegarde sur le cloud de l'utilisateur (Google Drive, OneDrive, iCloud, Ugreen, Synology, Dropbox, kDrive, pCloud, Proton Drive) ou serveur LiVi chiffré en option (inclus dans Signature, payant pour Essentiel et Plus, après conditions générales) ; partages par relais chiffré ; support par diagnostic sans montants et instantané chiffré ; 400 crédits par défaut, réglables ; frais d'IA = crédits consommés ; aucun essai ; valeurs anciennes selon la méthode ; méthodes de l'annuaire ; import sans limite visible ; Mes établissements sous Accueil ; parcours web clés reliés ; back-office en décembre 2028 ; enseignes réelles gardées au back-office.
+- Figma : 14 bloquants et 4 bloquants de conformité corrigés, 28 majeurs faits et 4 en partie, 16 mineurs faits ; 21 écrans iPhone alignés, 16 validés repassés à valider ; 20 liens web ; espaces insécables ; espacements liés aux variables. Version « Corrections du lot du 5 décembre (décision 0011) ».
+- Rapport : `docs/design/rapports/2026-12-10-corrections-lot-5-dec.md`. Inventaire : 158 validés, 126 à valider, 1 à faire.
+
 ## 2026-12-10 — Revue du lot du 5 décembre (maquettes et conformité)
 - Ordre : [old/ordres/2026-12-10_0540_relecture-des-82-nouveaux-ecrans-par-la-revue-des-maquettes-.md](../../old/ordres/2026-12-10_0540_relecture-des-82-nouveaux-ecrans-par-la-revue-des-maquettes-.md). Reprise du porteur à 5 h 35, relance à 10 h 48 (« Réessayer ») après la limite d'usage.
 - Revue des maquettes (agent `revue-maquettes`) : 82 cadres, 70 constats (14 bloquants, 32 majeurs, 24 mineurs) ; bloquants surtout de données (import, budget proposé, obligation, expositions, valeurs anciennes, méthodes par établissement, crédits IA) et deux règles produit au back-office (essai gratuit, taille des imports). Rapport : `docs/qualite/revues/2026-12-10-revue-maquettes-lot-5-dec.md`.

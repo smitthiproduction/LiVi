@@ -17,7 +17,7 @@ export const MESSAGES: readonly MessageErreur[] = [
   { code: 'MAINTENANCE', statut: 503, message: 'Cette fonction est en maintenance.', action: 'Vos données restent consultables sur cet appareil. Réessayez plus tard.', journaliser: 'info' },
   { code: 'VERSION_OBSOLETE', statut: 426, message: 'Cette version de LiVi n’est plus prise en charge.', action: 'Mettez l’application à jour.', journaliser: 'info' },
   { code: 'IMPORT_FORMAT_INCONNU', statut: 422, message: 'Nous ne reconnaissons pas ce fichier.', action: 'Choisissez l’établissement ou faites la correspondance des colonnes une fois.', journaliser: 'info' },
-  { code: 'IMPORT_TROP_VOLUMINEUX', statut: 413, message: 'Ce fichier est trop volumineux.', action: 'Découpez-le par année et importez chaque partie.', journaliser: 'info' },
+  { code: 'IMPORT_TROP_VOLUMINEUX', statut: 413, message: 'Ce fichier n’a pas pu être lu en entier.', action: 'Réessayez : LiVi le lit par parties, sans limite de taille. Si le problème continue, signalez-le depuis Profil.', journaliser: 'info' },
   { code: 'SYNCHRO_RECONNEXION', statut: 409, message: 'Votre banque demande une nouvelle confirmation.', action: 'Reconnectez le compte depuis sa fiche.', journaliser: 'info' },
   { code: 'SYNCHRO_INDISPONIBLE', statut: 503, message: 'La synchronisation de cet établissement est momentanément indisponible.', action: 'Vos dernières données restent affichées avec leur date. Réessayez plus tard.', journaliser: 'avertissement' },
   { code: 'IA_QUOTA_ATTEINT', statut: 429, message: 'Vos crédits LiVi IA du mois sont épuisés.', action: 'Ajoutez un pack de crédits ou attendez le renouvellement.', journaliser: 'info' },
