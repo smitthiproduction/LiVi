@@ -84,7 +84,7 @@
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
   "priorite": "MVP (juil. 2027)",
-  "contraintes": "Un compte en erreur n'est jamais compté comme à zéro : sa dernière valeur connue reste affichée avec sa date.",
+  "contraintes": "Un compte en erreur n'est jamais compté comme à zéro : sa dernière valeur connue reste affichée avec sa date. Valeur ancienne selon la méthode (décision 0011) : connexion ou clé 3 jours sans mise à jour réussie, relevé ou fichier 31 jours, saisie 90 jours, bien 12 mois sans réévaluation ; un crédit calculé n'est jamais ancien.",
   "dependance": "Aucune"
  },
  {
@@ -553,11 +553,11 @@
   "id": "IA-08",
   "module": "6. LiVi IA",
   "nom": "Coût de l'IA en temps réel",
-  "description": "Chaque tâche affiche son coût en crédits et en euros ; total du mois et performance nette des frais d'IA.",
+  "description": "Chaque tâche affiche son coût en crédits et en euros ; total du mois ; performance de vos placements sur 12 mois après la valeur des crédits consommés, avec la période, le signe et la flèche.",
   "surfaces": "iPhone, web",
   "offre": "Signature",
   "priorite": "V1.5 (oct. 2027)",
-  "contraintes": "Quota mensuel et plafond quotidien ; au-delà, packs de crédits.",
+  "contraintes": "Quota mensuel et plafond quotidien ; au-delà, packs de crédits. Frais de LiVi IA = valeur des crédits consommés (inclus dans l'abonnement) plus packs achetés ; mention « Performance passée de vos placements. Elle ne mesure pas un effet de LiVi IA. » (décision 0011).",
   "dependance": "Mesure à l'appel"
  },
  {
@@ -646,7 +646,7 @@
   "offre": "Option payante",
   "priorite": "V2 (2028)",
   "contraintes": "Option Famille 30 €/an, sur Plus ou Signature ; chaque membre choisit ce qu'il partage.",
-  "dependance": "Synchro chiffrée multi-utilisateurs"
+  "dependance": "Relais chiffré temporaire entre membres (décision 0011)"
  },
  {
   "id": "FAM-02",
@@ -685,11 +685,11 @@
   "id": "B2B-01",
   "module": "8. Famille et Société",
   "nom": "Partage avec un conseiller",
-  "description": "Lien de lecture temporaire vers un professionnel choisi par l'utilisateur.",
+  "description": "Lien de lecture temporaire vers un professionnel choisi par l'utilisateur : copie chiffrée sur l'appareil, déposée sur un relais chiffré temporaire, clé dans le lien.",
   "surfaces": "web",
   "offre": "Plus",
   "priorite": "V2 (2028)",
-  "contraintes": "Durée limitée, journalisé, révocable.",
+  "contraintes": "Durée limitée, journalisé, révocable ; LiVi ne peut pas lire la copie, effacée à l'expiration ou à la révocation (décision 0011).",
   "dependance": "Aucune"
  },
  {
@@ -707,7 +707,7 @@
   "id": "SEC-01",
   "module": "9. Confidentialité, sécurité, compte",
   "nom": "Base locale chiffrée",
-  "description": "Données sur l'appareil, chiffrées, déverrouillées par Face ID ou code.",
+  "description": "Données des actifs enregistrées sur l'appareil, chiffrées, déverrouillées par Face ID ou code ; LiVi ne les collecte pas (décision 0011).",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
   "priorite": "MVP (juil. 2027)",
@@ -717,13 +717,13 @@
  {
   "id": "SEC-02",
   "module": "9. Confidentialité, sécurité, compte",
-  "nom": "Sauvegarde et synchro chiffrées de bout en bout",
-  "description": "Sauvegarde cloud et synchronisation entre iPhone et web ; LiVi ne détient pas la clé.",
+  "nom": "Sauvegarde et synchro chiffrées, au choix",
+  "description": "Sauvegarde et synchronisation entre appareils et web par un cloud externe choisi par l'utilisateur (Google Drive, OneDrive, iCloud, NAS Ugreen, Synology, Dropbox, kDrive, pCloud, Proton Drive), ou par le serveur LiVi chiffré en option (fichiers CSV importés et saisies manuelles) ; fichier chiffré sur l'appareil, LiVi ne détient pas la clé.",
   "surfaces": "iPhone, web",
-  "offre": "Plus",
+  "offre": "Essentiel (cloud externe) ; serveur LiVi : inclus dans Signature, option payante pour Essentiel et Plus",
   "priorite": "MVP (juil. 2027)",
-  "contraintes": "Clé de récupération à conserver par l'utilisateur.",
-  "dependance": "Stockage UE"
+  "contraintes": "Clé de récupération à conserver par l'utilisateur ; serveur LiVi activé après acceptation de ses conditions générales, prix réglé dans le back-office (BO-01) ; iCloud seulement sur les appareils Apple (le web et Android passent par un autre cloud, le serveur LiVi ou l'export) ; décision 0011.",
+  "dependance": "Connecteurs des clouds externes ; stockage UE pour l'option serveur"
  },
  {
   "id": "SEC-03",
@@ -733,7 +733,7 @@
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
   "priorite": "MVP (juil. 2027)",
-  "contraintes": "Gratuit.",
+  "contraintes": "Gratuit, pour toutes les offres ; secours si aucun cloud n'est relié.",
   "dependance": "Aucune"
  },
  {
@@ -806,11 +806,11 @@
   "id": "BO-01",
   "module": "10. Back-office",
   "nom": "Offres et tarifs",
-  "description": "Créer et modifier offres, prix TTC, limites, essais, codes promo, option à vie ; tests de prix A/B.",
+  "description": "Créer et modifier offres, prix TTC, limites, codes promo, option à vie, prix de l'option serveur LiVi ; tests de prix A/B.",
   "surfaces": "back-office",
   "offre": "Interne",
   "priorite": "MVP (juil. 2027)",
-  "contraintes": "Prix App Store à aligner dans App Store Connect ; un prix modifié ne s'applique qu'aux nouveaux abonnements.",
+  "contraintes": "Prix App Store à aligner dans App Store Connect ; un prix modifié ne s'applique qu'aux nouveaux abonnements ; aucun essai gratuit (décisions 0010 et 0011).",
   "dependance": "Stripe, App Store Connect"
  },
  {
@@ -821,7 +821,7 @@
   "surfaces": "back-office",
   "offre": "Interne",
   "priorite": "V1.5 (oct. 2027)",
-  "contraintes": "Alerte si le coût IA moyen dépasse le budget par abonné.",
+  "contraintes": "Valeurs par défaut (décision 0011) : Signature 400 crédits par mois et 40 par jour ; traduction d'une consigne 3 crédits, question 2, demande de conseil refusée 1, ordre préparé 1, relevé PDF 2, rapport commenté 2 ; réglables d'après le business model. Alerte si le coût IA moyen dépasse le budget par abonné.",
   "dependance": "API Claude"
  },
  {
@@ -883,11 +883,11 @@
   "id": "BO-08",
   "module": "10. Back-office",
   "nom": "Utilisateurs et support",
-  "description": "Recherche par identifiant, offre, remboursements, demandes RGPD, tickets ; accès assisté sur consentement temporaire.",
+  "description": "Recherche par identifiant, offre, remboursements, demandes RGPD, tickets ; diagnostic sans montants envoyé par l'utilisateur, et instantané chiffré temporaire qu'il ouvre au support sur demande.",
   "surfaces": "back-office",
   "offre": "Interne",
   "priorite": "MVP (juil. 2027)",
-  "contraintes": "Aucune donnée financière visible par défaut.",
+  "contraintes": "LiVi ne détient pas les données des actifs : aucune donnée financière visible sans instantané ouvert par l'utilisateur (30 minutes, lecture seule, révocable, journalisé ; décision 0011).",
   "dependance": "Outil de support"
  },
  {

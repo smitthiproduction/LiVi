@@ -2,6 +2,23 @@
 
 Une entrée par livraison ou décision, la plus récente en haut. Les ordres complets sont dans [`old/ordres/`](../../old/README.md).
 
+## 2026-12-11 — Relecture du lot corrigé et nouveaux constats corrigés
+- Ordre : [old/ordres/2026-12-11_0125_relecture-du-lot-corrige-themes-clair-et-pastel-compris.md](../../old/ordres/2026-12-11_0125_relecture-du-lot-corrige-themes-clair-et-pastel-compris.md).
+- Relecture (agent `revue-maquettes`, `docs/qualite/revues/2026-12-11-relecture-corrections-lot-5-dec.md`) : 53 constats corrigés, 11 en partie, 2 régressions ; 27 nouveaux constats, dont 1 bloquant (journal de LiVi IA sur iPhone, MQ-120) ; thèmes Clair et Pastel sans défaut sur 16 cadres ; 20 liens web corrects.
+- Corrections : les 27 nouveaux constats et les 2 régressions ; parcours web d'ajout aligné sur Banque Rivière ; amortissement recalé (intérêts de novembre 217,61 €) ; espace fine pour les milliers sur les pages 10 à 12, comme sur l'iPhone. Inventaire : 156 validés, 128 à valider, 1 à faire.
+
+## 2026-12-10 — Décision 0011 et corrections du lot du 5 décembre
+- Ordre : [old/ordres/2026-12-10_1552_corriger-le-lot-du-5-decembre-apres-debat-sur-les-decisions.md](../../old/ordres/2026-12-10_1552_corriger-le-lot-du-5-decembre-apres-debat-sur-les-decisions.md). Débat en trois séries de questions ; remarque du porteur à 15 h 58 : données des actifs sur le téléphone, sauvegarde chiffrée possible sur un cloud externe.
+- Décision 0011 : données des actifs sur l'appareil ; sauvegarde sur le cloud de l'utilisateur (Google Drive, OneDrive, iCloud, Ugreen, Synology, Dropbox, kDrive, pCloud, Proton Drive) ou serveur LiVi chiffré en option (inclus dans Signature, payant pour Essentiel et Plus, après conditions générales) ; partages par relais chiffré ; support par diagnostic sans montants et instantané chiffré ; 400 crédits par défaut, réglables ; frais d'IA = crédits consommés ; aucun essai ; valeurs anciennes selon la méthode ; méthodes de l'annuaire ; import sans limite visible ; Mes établissements sous Accueil ; parcours web clés reliés ; back-office en décembre 2028 ; enseignes réelles gardées au back-office.
+- Figma : 14 bloquants et 4 bloquants de conformité corrigés, 28 majeurs faits et 4 en partie, 16 mineurs faits ; 21 écrans iPhone alignés, 16 validés repassés à valider ; 20 liens web ; espaces insécables ; espacements liés aux variables. Version « Corrections du lot du 5 décembre (décision 0011) ».
+- Rapport : `docs/design/rapports/2026-12-10-corrections-lot-5-dec.md`. Inventaire : 158 validés, 126 à valider, 1 à faire.
+
+## 2026-12-10 — Revue du lot du 5 décembre (maquettes et conformité)
+- Ordre : [old/ordres/2026-12-10_0540_relecture-des-82-nouveaux-ecrans-par-la-revue-des-maquettes-.md](../../old/ordres/2026-12-10_0540_relecture-des-82-nouveaux-ecrans-par-la-revue-des-maquettes-.md). Reprise du porteur à 5 h 35, relance à 10 h 48 (« Réessayer ») après la limite d'usage.
+- Revue des maquettes (agent `revue-maquettes`) : 82 cadres, 70 constats (14 bloquants, 32 majeurs, 24 mineurs) ; bloquants surtout de données (import, budget proposé, obligation, expositions, valeurs anciennes, méthodes par établissement, crédits IA) et deux règles produit au back-office (essai gratuit, taille des imports). Rapport : `docs/qualite/revues/2026-12-10-revue-maquettes-lot-5-dec.md`.
+- Conformité (agent `conformite`) : 30 écrans sensibles, 4 bloquants (ordre préparé sans la mention imposée sur MQ-179, LiVi IA achetable avant sa sortie sur MQ-230, affiliation sans état désactivé sur MQ-183, seuil de 20 contributeurs au lieu de 50 sur MQ-198). Avis : `docs/qualite/revues/2026-12-10-conformite-lot-5-dec.md`.
+- Aucune correction faite : les 110 écrans restent à valider, en attente des décisions du porteur.
+
 ## 2026-12-05 — Écrans restants des autres formats, du web et du back-office
 - Ordre : [old/ordres/2026-12-05_1354_dessiner-les-ecrans-restants-des-autres-formats-du-web-et-du.md](../../old/ordres/2026-12-05_1354_dessiner-les-ecrans-restants-des-autres-formats-du-web-et-du.md). Accord du porteur à 13 h 51 : « ok vas y ».
 - Figma : 82 cadres dessinés (page 10 : 17, page 11 : 40, page 12 : 25 dont MQ-213 créé), étiquettes « à valider » ; étiquette « Validée » ajoutée sur MQ-256 ; rangées réalignées sur les trois pages. Chiffres alignés sur les données fictives communes après une première passe qui s'en écartait (établissements, prêts, budget, consignes, séance du 13 nov.).
