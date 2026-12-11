@@ -87,4 +87,4 @@ Sous le prix de la fiche action, la carte du meilleur prix ouvre *Lieux et court
 
 ## Back-office
 
-Barre latérale : Tableau de bord · Utilisateurs · Offres · Drapeaux et ajustements · Maintenance et tests · Journaux · Erreurs · Bugs · Audits · Messages d'erreur · Modèles CSV · Annuaire des enseignes · Annuaire des établissements · Éditeur promotionnel · Classes d'actifs · Marchés · Connecteurs · Quotas IA · Contenus · Conformité · Pilotage · Rôles. Détail dans `docs/exploitation/back-office.md`.
+Barre latérale : Tableau de bord · Utilisateurs · Offres · Drapeaux et ajustements · Maintenance et tests · Journaux · Erreurs · Bugs · Audits · Messages d'erreur · Modèles CSV · Annuaire des enseignes · Annuaire des établissements · Classes d'actifs · Enveloppes et plafonds · Marchés · Connecteurs · Quotas IA · Contenus · Éditeur promotionnel · Conformité · Pilotage · Rôles. Détail dans `docs/exploitation/back-office.md`.

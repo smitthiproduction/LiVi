@@ -143,3 +143,47 @@ Manque un lien depuis le bouton d'ajout de l'accueil web (MQ-149), introuvable p
   - ses conditions générales ;
   - les avis juridiques listés par la conformité ;
   - le nom de l'agrégateur et du fournisseur de cours.
+
+## Suite de la relecture du 11 décembre
+
+La relecture du lot corrigé (`docs/qualite/revues/2026-12-11-relecture-corrections-lot-5-dec.md`) a vérifié les corrections et trouvé 27 nouveaux constats : 1 bloquant, 11 majeurs et 15 mineurs. Elle a aussi relevé 2 régressions et 11 corrections partielles. Tous les nouveaux constats ont été corrigés le 11 décembre, sauf mention contraire.
+
+| Constat | Correction |
+|---|---|
+| N-01 (bloquant), MQ-120 | Journal de LiVi IA sur iPhone aligné sur MQ-179 : « Aperçu · 0,31 ETH, votre quantité · rien n'a été transmis : soumis à l'avis juridique », « rappel, aucun ordre », « votre seuil » et « cours différé de 07:40 ». |
+| N-02, MQ-159 | « Ajouter une règle » passe en style Secondaire : un seul bouton principal. |
+| N-03, MQ-151, MQ-161 à MQ-164 | Le bouton « Ajouter une opération » de l'en-tête est masqué sur ces fiches, qui portent déjà l'action. |
+| N-04, MQ-171 | « clôture du 13 nov. · fournisseur sous licence » sous le cours du référentiel. |
+| N-05, MQ-196 | Lignes « Ordre préparé en aperçu · 1 » et « Demande de conseil refusée · 1 » réglables dans le back-office. |
+| N-06, MQ-014 | « LiVi ne peut pas lire vos données : la copie du serveur LiVi est chiffrée avec votre clé. » Formulation à confirmer par l'agent `conformite`. |
+| N-07, MQ-014 | La ligne « Cloud de sauvegarde » devient une ligne à chevron, « Proton Drive · changer pour Google Drive, OneDrive, iCloud, NAS Ugreen ou Synology, Dropbox, kDrive ou pCloud ». |
+| N-08, MQ-225 | Le panneau montre Banque Rivière, sélectionnée dans la liste, avec ses méthodes : connexion automatique, fichier (préréglage Banque Rivière v5), saisie. Le bouton « Continuer avec la connexion automatique » mène à MQ-228. Les écrans suivants restent cohérents. |
+| N-09, MQ-227 | « ▲ +0,51 % · séance du 13 nov. ». |
+| N-10, MQ-173 | Étiquettes de l'axe à largeur fixe, centrées, sur deux lignes au besoin. |
+| N-11, MQ-188 | « Attente fournisseur ». |
+| N-12, MQ-179 | Ligne « 07:10 · Consigne reprise · 3 crédits » ajoutée au journal web. La traduction en cours est « décomptée à la validation ». Le journal est le même sur iPhone et sur le web : 11 crédits. |
+| N-13, MQ-234 | Montants de MQ-233 copiés dans la liste derrière la feuille. |
+| N-14, MQ-225, MQ-234, MQ-213 | Méthodes écrites comme sur l'iPhone : « Connexion · clé · fichier », « Fichier · PDF », etc. |
+| N-15, MQ-152, MQ-175, MQ-043, MQ-044 | Intérêts de novembre à 217,61 € (193 426,71 × 1,35 % / 12), capital 686,12 €, restant dû d'octobre 193 426,71 €. Capital remboursé en novembre : 956,28 €. Février : 688,44 € et 190 677,58 €. Le restant dû de novembre, 192 740,59 €, ne change pas. MQ-043 et MQ-044 (iPhone) repassent « à valider ». |
+| N-16 | Entrée « Drapeaux et ajustements » sur les 26 écrans du back-office ; `docs/produit/navigation.md` liste les 23 entrées dans l'ordre de Figma. |
+| N-17, MQ-115 | Mention exacte : « Performance passée de vos placements. Elle ne mesure pas un effet de LiVi IA. » |
+| N-18, MQ-242 | Pied d'e-mail signé « LiVi », en attendant la raison sociale. |
+| N-19, MQ-282, MQ-203, MQ-264 | Prix écrit « 40 € par an » partout, espace insécable avant €. |
+| N-20, MQ-228 | « Incluse dans votre offre Signature · jusqu'à 10 connexions ». |
+| N-21, MQ-183 | Plus à l'état « Publiée ». |
+| N-22, MQ-169 | Colonne « Ouverture » de l'équivalent textuel : heure locale, heure de Paris et délai, pour les 7 places. |
+| N-23, MQ-233, MQ-234 | Rail de l'iPad sur Accueil. |
+| N-24, MQ-173 | Segments « Pays » et « Devise » atténués, en accord avec « dès octobre 2027 ». |
+| N-25, pages 10 à 12 | Retour à l'espace fine insécable (U+202F) pour les milliers et avant %, comme sur l'iPhone ; espace insécable (U+00A0) avant € (466 textes). Mesure en Manrope 28 pt : l'espace fine fait environ 3 px, contre 5 px pour une espace ordinaire. La séparation est donc discrète sur les grands chiffres. Pour une séparation plus visible, il faudrait passer à U+00A0 partout, iPhone compris (choix du porteur ou de l'agent `design-system`). |
+| N-26, MQ-231 | « contenu des notifications du navigateur masqué par défaut » ; résumé hebdomadaire du dimanche 8 nov. rangé sous « Semaine précédente ». |
+| N-27, MQ-222 | « Chaque nuit sur Proton Drive ». |
+
+Restent ouverts après cette passe (connus et annoncés) :
+- P10-09 : réticule commun aux 4 graphiques ;
+- P11-11 : cadre web « Préférences » ;
+- P11-14 : MQ-230 sur le modèle de MQ-212 ;
+- P11-23, P11-24, P11-25 ;
+- P11-27 : nom du cadre MQ-224 ;
+- P12-10 : colonne des dates de sortie ;
+- X-07 : navigation du back-office en composant ;
+- la confirmation de N-06 par la conformité.
