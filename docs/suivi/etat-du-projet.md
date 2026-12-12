@@ -1,9 +1,16 @@
 # État du projet
 
-_Mis à jour le 5 décembre 2026. À relire avant toute tâche, à mettre à jour après chaque livraison._
+_Mis à jour le 12 décembre 2026. À relire avant toute tâche, à mettre à jour après chaque livraison._
 
 ## En une phrase
 Le dépôt est amorcé : arborescence complète, règles pour les agents, socles testés (calculs, classification des actifs, marchés mondiaux, sources de cours et meilleur prix, drapeaux et maintenance, audit, messages d'erreur, rôles du back-office, formats d'écran) et squelettes des quatre applications. **Aucune application n'est encore utilisable de bout en bout** : les écrans sont des squelettes branchés sur les socles, sans données réelles ni dépendances installées.
+
+## Dossier pour les financeurs et premier lancement (12 décembre 2026)
+- Les neuf documents du dossier ont été vérifiés par le comité de lecture (15 experts, 518 constats dont 12 bloquants) et par la contre-expertise (21 agents) ; synthèses hors dépôt (`livi-dossiers/…/SYN-synthese.md`). Verdict : non présentable en l'état ; tableur de 2026 exact, mais offres, hypothèses et calendrier dépassés.
+- Décision 0013 (plan sobre), qui modifie le financement de la 0012 : aucune levée ni aide comptée, apport de 8 000 € et prêt bancaire de 15 000 € en coussin, aucune rémunération par la société sur 2027-2031, charges fixes limitées à l'obligatoire, services payés à l'usage compris dans les offres avec un quota, chaîne YouTube dès janvier 2027 sans publicité payée. Central rentable chaque mois dès octobre 2029. Point de départ de tout chiffrage : [fiche de contraintes](../business/fiche-contraintes.md). Reste au porteur : la taille du coussin (15 000 € ou environ 30 000 € sur 7 ans), la grille de quotas par offre.
+- Décision 0012 : MVP sur iPhone seul (46 entrées : 36 fonctions, 8 outils de back-office, 2 exigences), bêta en juillet 2027, lancement public en octobre 2027, V1.5 en avril 2028 (web avec formule mensuelle, synchronisation, Signature) ; Plus 40 €/an ou 4,99 €/mois sur le web, Signature 150 €/an ou 16,99 €/mois ; revenus annexes hors du scénario central ; financement combiné, remplacé par la décision 0013 ; TVA dès la création ; vente dans l'UE et l'EEE.
+- Fait, hors dépôt : prévisionnel 2027-2031 (version 3 « plan sobre ») et huit documents réécrits puis recalés sur la décision 0013 (business plan, présentation, cahier des fonctionnalités, cahier des charges, cadrage, parcours au lancement, état des maquettes et ajustements) ; liens dans `docs/business/README.md`. Reste au porteur : son parcours, ses compétences et ses revenus personnels, puis les seuils des points de décision de 2027.
+- Défauts de code relevés par la contre-expertise, à traiter dans un lot séparé : rendement personnel (XIRR) qui inverse le signe des fortes pertes, seuil de revente qui impose une perte, lecture de « -12.50 », plage de versions de Next.js exposée à la CVE-2025-55182.
 
 ## Ce qui est fait et testé (sans installation, `pnpm verifier`)
 | Élément | Où | Tests |
@@ -34,15 +41,15 @@ Fichier Figma « LiVi — Maquettes » : variables des trois thèmes (44 couleur
 ## Bloquants et points à valider
 | Sujet | Statut | Qui |
 |---|---|---|
-| Visibilité du dépôt GitHub | Dépôt public, alors que la licence est propriétaire et que `docs/business/` contient des chiffres de financement : à passer en privé si ce n'est pas voulu | Porteur de projet |
+| Visibilité du dépôt GitHub | Passage en privé demandé le 12 décembre (décision 0012) ; à faire dans les paramètres GitHub, l'accès de la session ne le permettant pas | Porteur de projet |
 | Fichier de verrouillage `pnpm-lock.yaml` | Absent : le job d'installation de la CI (vert) reste non bloquant jusqu'à son commit. La CI le génère en artefact « pnpm-lock » | Porteur ou `qa-tests` |
 | Avis juridique sur les ordres courtiers | À obtenir avant toute transmission d'ordre | Porteur + avocat |
 | Avis RGPD sur le consentement à la contribution anonyme | À obtenir avant le lancement | Porteur + avocat |
 | Licences de données de marché (temps réel, différé, consensus) | À négocier ; aucun contrat signé. EuroCTP proposé pour le meilleur prix (bande consolidée européenne) ; Google Finance et Yahoo Finance « sous réserve » (aucune licence d'affichage publique), visibles mais désactivés. Décision 0008 | Porteur |
 | Liens d'affiliation vers les courtiers (décision 0008) | Désactivés (drapeau `affiliation-courtiers`) : avis juridique et statut ORIAS à obtenir ; liens simples en attendant | Porteur + `conformite` |
-| Priorités FIC-12, FIC-13, FIC-14 et BO-30 | Proposées en V1.5 (oct. 2027), registre BO-07 au MVP : à confirmer | Porteur |
+| Priorités FIC-12, FIC-13, FIC-14 et BO-30 | FIC-13, FIC-14 et BO-30 en V1.5 (avr. 2028), FIC-12 en V2 (2029) sur devis de licence, registre BO-07 au MVP (décision 0012) | Porteur |
 | Compte développeur Apple, identifiants Apple et Google, clé Anthropic | À créer, à stocker hors dépôt | Porteur |
-| Écran des offres (MQ-201) | Corrigé le 26 nov. (fonctions datées, liens légaux) ; présentation à égalité et paiement annuel confirmés le 4 déc. (décision 0010). Les liens Conditions et Confidentialité ouvrent des pages qui n'existent pas encore | Porteur, puis `conformite` |
+| Écran des offres (MQ-201) | Corrigé le 26 nov. (fonctions datées, liens légaux) ; présentation à égalité et paiement annuel confirmés le 4 déc. (décision 0010) ; formule mensuelle sur le web ajoutée le 12 déc. (décision 0012), écrans des offres et de l'abonnement à reprendre. Les liens Conditions et Confidentialité ouvrent des pages qui n'existent pas encore | Porteur, puis `conformite` |
 | Test UX par personas du 26 nov. (`rapports-ux/_synthese.md`, sept rapports après relance) | Aucun persona n'atteint son objectif. Corrigé le 26 nov. (décision 0009) : récapitulatif, confirmation, état de l'offre, résiliation, fonctions datées, offres web, saisie à la main, modification d'une enveloppe, texte agrandi pour l'accueil et les offres. Restent : confirmation et résiliation sur le web, enveloppe créée à la main, séparation pro et perso (décision), texte agrandi pour Budget | `design-system`, puis relance des tests |
 | Écarts relevés par la chronique du 26 nov. (`docs/chronique/REPORT.md`, chapitre 7) | Business plan, feuille de route et catalogue divergent (nombre de fonctions, calendrier de la bêta, offres au lancement) ; Bourse French Tech à revoir ; Finary propose déjà une IA | Porteur |
 | Revue du lot du 5 déc. (pages 10 à 12) | 10 déc. : revue des maquettes, 70 constats dont 14 bloquants (`docs/qualite/revues/2026-12-10-revue-maquettes-lot-5-dec.md`) ; conformité, 4 bloquants sur 30 écrans (`docs/qualite/revues/2026-12-10-conformite-lot-5-dec.md`). Tranché le 10 déc. (décision 0011) et corrigé (rapport `docs/design/rapports/2026-12-10-corrections-lot-5-dec.md`) ; restent le prix et les conditions de l'option serveur LiVi, et les avis juridiques | Porteur |

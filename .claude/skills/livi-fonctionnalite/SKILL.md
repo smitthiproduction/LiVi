@@ -7,7 +7,7 @@ description: Ajouter ou modifier une fonctionnalité de LiVi de bout en bout : c
 
 ## 1. Catalogue
 Ajouter ou modifier l'entrée dans `docs/produit/catalogue.json` :
-`{"id": "MOD-NN", "module": "NN. Nom", "nom", "description", "surfaces", "offre": "Essentiel|Plus|Signature|Option payante|Interne", "priorite": "MVP (juil. 2027)|V1.5 (oct. 2027)|V2 (2028)|V3 (2029)", "contraintes", "dependance"}`.
+`{"id": "MOD-NN", "module": "NN. Nom", "nom", "description", "surfaces", "offre": "Essentiel|Plus|Signature|Option payante|Interne", "priorite": "MVP (oct. 2027)|V1.5 (avr. 2028)|V2 (2029)|V3 (2030)", "contraintes", "dependance"}`.
 L'identifiant ne change jamais une fois publié. Puis `pnpm docs:generate`.
 
 ## 2. Spécification

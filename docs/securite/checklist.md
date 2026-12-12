@@ -23,4 +23,4 @@
 ## Avant une version
 - [ ] Analyse CodeQL et dépendances verte.
 - [ ] Revue de l'agent `securite`.
-- [ ] Audit externe avant le lancement public (juillet 2027), puis annuel.
+- [ ] Audit externe avant le lancement public (octobre 2027, décision 0012), puis annuel.

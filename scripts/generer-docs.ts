@@ -42,7 +42,7 @@ writeFileSync(join(racine, 'docs/produit/classes-actifs.md'), md);
 interface F { id: string; module: string; nom: string; description: string; surfaces: string; offre: string; priorite: string; contraintes: string; dependance: string }
 const cat: F[] = JSON.parse(readFileSync(join(racine, 'docs/produit/catalogue.json'), 'utf8'));
 const modules = [...new Set(cat.map((f) => f.module))].sort((a, b) => parseInt(a) - parseInt(b));
-const prios = ['MVP (juil. 2027)', 'V1.5 (oct. 2027)', 'V2 (2028)', 'V3 (2029)'];
+const prios = ['MVP (oct. 2027)', 'V1.5 (avr. 2028)', 'V2 (2029)', 'V3 (2030)'];
 let c = avert + '# Catalogue des fonctionnalités\n\n';
 c += `Source de vérité : \`docs/produit/catalogue.json\` (${cat.length} fonctionnalités). Pour ajouter ou modifier une fonctionnalité, suivre la skill \`livi-fonctionnalite\`.\n\n`;
 c += '| Module | Total | ' + prios.join(' | ') + ' |\n|---|---|' + prios.map(() => '---').join('|') + '|\n';

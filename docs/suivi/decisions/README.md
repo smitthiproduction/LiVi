@@ -15,3 +15,5 @@ Une décision structurante = un fichier `NNNN-titre.md` (contexte, décision, co
 | [0008](0008-sources-de-cours-et-meilleur-prix.md) | Sources de cours au choix, meilleur prix et registre des identifiants | 2026-11-26 | Acceptée |
 | [0010](0010-validation-onglets-dates-et-direction-aeree.md) | Validation des lots de novembre, cinq onglets datés et direction aérée | 2026-12-04 | Acceptée (point 4 le 5 décembre) |
 | [0011](0011-donnees-sur-l-appareil-sauvegarde-et-reponses-a-la-revue.md) | Données sur l'appareil, sauvegarde au choix et réponses à la revue du 10 décembre | 2026-12-10 | Acceptée |
+| [0012](0012-premier-lancement-offres-et-dossier-financeurs.md) | Premier lancement sur iPhone, offres mensuelles sur le web et dossier pour les financeurs | 2026-12-12 | Acceptée (points 6 et 7 modifiés par 0013) |
+| [0013](0013-plan-sobre-chaine-youtube-et-services-a-l-usage.md) | Plan sobre : lancement sans levée, chaîne YouTube et services payés à l'usage | 2026-12-12 | Acceptée |
