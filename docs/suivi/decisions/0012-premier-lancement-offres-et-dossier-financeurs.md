@@ -67,7 +67,8 @@ Les deux synthèses sont hors du dépôt : `livi-dossiers/revue-documents/2026-1
    - Signature : 150 € par an, ou 16,99 € par mois sur le web.
    - L'App Store ne vend que l'abonnement annuel ; la formule mensuelle n'existe que sur le web, plus chère pour couvrir les frais de paiement et une résiliation plus forte.
    - Aucun essai gratuit (décisions 0010 et 0011, confirmées).
-   - La preuve de demande passe par la liste d'attente et une pré-commande de Plus avant le lancement.
+   - La preuve de demande passe par la liste d'attente, des entretiens avec de vrais utilisateurs et la bêta. Une pré-commande a été proposée mais n'est pas retenue.
+   - Les prix sont confirmés après le calcul du prévisionnel. Des prix plus élevés (49 € ou 59 € pour Plus) réduisaient le besoin de financement, mais le porteur garde 40 € et 150 €.
    - Le point 3 de la décision 0010 est modifié pour la seule formule mensuelle sur le web. Les trois cartes restent de même poids, sans offre présélectionnée.
 
 5. **Revenus annexes hors du scénario central** : affiliation vers les courtiers (désactivée jusqu'à l'avis juridique et l'ORIAS, décision 0008), statistiques anonymes, offre conseillers et option Confidentialité à vie.
@@ -75,13 +76,22 @@ Les deux synthèses sont hors du dépôt : `livi-dossiers/revue-documents/2026-1
    - Au lancement, la contribution anonyme n'existe pas encore : la limite d'Essentiel est de 5 comptes pour tous.
 
 6. **Financement** : trois leviers combinés.
-   - Un plan de dépenses réduit.
-   - Des prêts et des aides : prêt d'honneur, prêt bancaire avec différé, Bourse French Tech calculée sur ses dépenses éligibles réelles et validée par Bpifrance.
-   - Puis une petite levée (business angels ou financement participatif), conditionnée à des jalons chiffrés.
+   - **Un plan de dépenses encore réduit**, décidé après le premier calcul du prévisionnel :
+     - aucune rémunération du fondateur avant janvier 2030 ;
+     - données de marché limitées aux cours de clôture jusqu'en 2029 ;
+     - services du marché à la place d'une partie du back-office.
+   - **Des prêts et des aides** :
+     - apport de 8 000 € ;
+     - prêt d'honneur de 30 000 € apporté en compte courant ;
+     - prêt bancaire de 15 000 € avec 6 mois de différé ;
+     - Bourse French Tech calculée sur les dépenses éligibles du programme (environ 13,9 k€ au central), à faire valider par Bpifrance.
+   - **Deux levées conditionnées à des jalons** :
+     - 70 000 € en juillet 2028, si au moins 150 abonnés payants en juin 2028 ;
+     - 90 000 € en avril 2030, si au moins 600 abonnés payants en mars 2030.
 
-   Les montants sont fixés dans le prévisionnel 2027-2031.
+   Le prévisionnel 2027-2031 (hors dépôt) montre que le scénario central n'atteint pas l'équilibre en 2031, même avec ces deux levées. Sans levée, le besoin médian est d'environ 150 k€ au-delà des prêts et des aides (10 000 tirages). Si le jalon 1 n'est pas atteint, un plan d'économies et une réorientation s'appliquent.
 
-7. **Rémunération du fondateur** : aucune avant juillet 2029. Ses revenus personnels pendant cette période sont décrits à part dans le business plan.
+7. **Rémunération du fondateur** : aucune avant janvier 2030 (d'abord « avant mi-2029 », reportée par le porteur après le calcul du prévisionnel). Ses revenus personnels pendant cette période sont décrits à part dans le business plan.
 
 8. **Fiscalité et création de la société**
    - Option pour la TVA dès l'immatriculation, au régime réel avec déclaration mensuelle.
