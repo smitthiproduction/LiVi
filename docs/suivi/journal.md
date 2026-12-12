@@ -2,6 +2,13 @@
 
 Une entrée par livraison ou décision, la plus récente en haut. Les ordres complets sont dans [`old/ordres/`](../../old/README.md).
 
+## 2026-12-12 — Plan sobre : lancement sans levée (décision 0013)
+- Ordre : [old/ordres/2026-12-12_1258_plan-sobre-livi-rentable-sans-financement-chaine-youtube-ser.md](../../old/ordres/2026-12-12_1258_plan-sobre-livi-rentable-sans-financement-chaine-youtube-ser.md).
+- Le porteur a contesté un plan déficitaire. Aucune erreur de calcul n'a été trouvée, mais une erreur de cadrage : des dépenses recommandées par des experts (avocat, test d'intrusion, publicité, freelances, salaire, forfait minimum de l'agrégateur) avaient été posées comme certaines, contre le modèle décidé par le porteur.
+- Décision 0013 : plan sobre au centre (aucune levée ni aide, apport de 8 000 € et prêt bancaire de 15 000 € en coussin) ; aucune rémunération par la société sur 2027-2031 ; charges fixes limitées à l'obligatoire ; cours sous licence dès le lancement ; services payés à l'usage, compris dans les offres avec un quota et couverts par leur prix ; chaîne YouTube et contenus du fondateur dès janvier 2027, sans publicité payée.
+- Prévisionnel version 3 (hors dépôt) : central rentable chaque mois dès octobre 2029 ; 1 344 abonnés payants et 70 282 € de chiffre d'affaires en 2031, excédent brut d'exploitation de +28 509 € ; point bas de −6 038 € en mai 2029 avec l'apport seul, de +2 292 € avec le prêt. Sans mesure de gestion, la trésorerie passe sous zéro dans 70 % des 10 000 tirages malgré le prêt : la taille du coussin reste à décider.
+- Les sept documents du dossier, la présentation et le tableur ont été recalés le même jour ; [fiche de contraintes du porteur](../business/fiche-contraintes.md) ajoutée comme point de départ de tout chiffrage. Plugin `realisme-chiffrage` (agent de vérification du réalisme des coûts) remis au porteur.
+
 ## 2026-12-12 — Dossier pour les financeurs refait
 - Huit documents réécrits à partir des deux synthèses, de la décision 0012 et du prévisionnel 2027-2031 : business plan (18 sections, graphique de trésorerie par scénario), présentation de 15 diapositives (design system LiVi), cahier des fonctionnalités (182 fonctions), cahier des charges, document de cadrage (retenu et écarté), parcours utilisateur au lancement, état des maquettes et ajustements. Liens : [business](../business/README.md).
 - Chaque chiffre vient du prévisionnel du 12 décembre 2026 ou d'une source datée ; les chiffres de novembre 2026 ne sont plus cités.
