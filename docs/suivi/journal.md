@@ -2,6 +2,11 @@
 
 Une entrée par livraison ou décision, la plus récente en haut. Les ordres complets sont dans [`old/ordres/`](../../old/README.md).
 
+## 2026-12-12 — Dossier pour les financeurs refait
+- Huit documents réécrits à partir des deux synthèses, de la décision 0012 et du prévisionnel 2027-2031 : business plan (18 sections, graphique de trésorerie par scénario), présentation de 15 diapositives (design system LiVi), cahier des fonctionnalités (182 fonctions), cahier des charges, document de cadrage (retenu et écarté), parcours utilisateur au lancement, état des maquettes et ajustements. Liens : [business](../business/README.md).
+- Chaque chiffre vient du prévisionnel du 12 décembre 2026 ou d'une source datée ; les chiffres de novembre 2026 ne sont plus cités.
+- À compléter par le porteur : parcours, compétences et revenus personnels (business plan, section « Le porteur du projet », et dernière diapositive).
+
 ## 2026-12-12 — Revues du dossier pour les financeurs et décision 0012
 - Ordre : [old/ordres/2026-12-12_1114_refonte-du-dossier-pour-les-financeurs-et-decisions-du-12-de.md](../../old/ordres/2026-12-12_1114_refonte-du-dossier-pour-les-financeurs-et-decisions-du-12-de.md).
 - Comité de lecture (15 experts) sur les neuf documents : 518 constats, dont 12 bloquants ; verdict « prêt après corrections » pour le prêt d'honneur et les aides, « pas prêt » pour la banque et les investisseurs. Contre-expertise (21 agents) : tableur exact, mais dossier non présentable en l'état ; trésorerie de fin 2029 corrigée vers −40 k€ ; MVP à 73 fonctions intenable. Synthèses et rapports hors dépôt (`livi-dossiers/`).

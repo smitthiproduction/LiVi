@@ -53,4 +53,10 @@ Réponses du porteur aux questions (12 décembre 2026, après les synthèses du 
 
 ## Résultat
 
-_À compléter après livraison, le jour même : commits, fichiers créés ou modifiés, tests, écarts par rapport au plan._
+- Revues : comité de lecture (15 experts, 518 constats) et contre-expertise (21 agents), synthèses hors dépôt (`livi-dossiers/`).
+- Relevé de Finary et de Revolut Invest (document du projet `claude/livi-benchmark-finary-revolut.md`).
+- Décision 0012, catalogue recalé (46 entrées au MVP), docs générées ; commits 0227c59 et 1121995.
+- Prévisionnel 2027-2031 refait hors dépôt (`LiVi_previsionnel_2027-2031.xlsx`, 13 onglets, environ 20 670 formules, bilan équilibré, 10 000 tirages).
+- Documents réécrits, publiés comme artefacts privés : business plan, présentation (15 diapositives), cahier des fonctionnalités, cahier des charges, cadrage, parcours utilisateur au lancement, état des maquettes et ajustements ; liens dans `docs/business/README.md`.
+- Écarts par rapport au plan : la revue des maquettes et le rapport d'ajustement sont réunis en un seul document ; la lettre de demande par financeur n'est pas faite (optionnelle) ; le parcours et les revenus du porteur restent à compléter par lui.
+- Vérifications : `node scripts/verifier-docs.mjs` et tests des paquets et des applications.
