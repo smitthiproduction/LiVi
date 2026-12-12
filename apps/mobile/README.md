@@ -1,6 +1,6 @@
 # LiVi — application iPhone et Android
 
-Expo + React Native. iOS en priorité (lancement juillet 2027), Android et pliables en 2028 avec le même code.
+Expo + React Native. iOS en priorité (bêta en juillet 2027, lancement public en octobre 2027, décision 0012), Android et pliables ensuite avec le même code.
 
 - Règles de développement : [CLAUDE.md](CLAUDE.md)
 - Formats d'écran : [../../docs/design/responsive-et-formats.md](../../docs/design/responsive-et-formats.md)

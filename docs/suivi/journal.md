@@ -2,6 +2,13 @@
 
 Une entrée par livraison ou décision, la plus récente en haut. Les ordres complets sont dans [`old/ordres/`](../../old/README.md).
 
+## 2026-12-12 — Revues du dossier pour les financeurs et décision 0012
+- Ordre : [old/ordres/2026-12-12_1114_refonte-du-dossier-pour-les-financeurs-et-decisions-du-12-de.md](../../old/ordres/2026-12-12_1114_refonte-du-dossier-pour-les-financeurs-et-decisions-du-12-de.md).
+- Comité de lecture (15 experts) sur les neuf documents : 518 constats, dont 12 bloquants ; verdict « prêt après corrections » pour le prêt d'honneur et les aides, « pas prêt » pour la banque et les investisseurs. Contre-expertise (21 agents) : tableur exact, mais dossier non présentable en l'état ; trésorerie de fin 2029 corrigée vers −40 k€ ; MVP à 73 fonctions intenable. Synthèses et rapports hors dépôt (`livi-dossiers/`).
+- Relevé de Finary et de Revolut Invest dans le navigateur (lecture seule, aucun montant du porteur) : qualité du design, défauts, 23 fonctions manquantes, exclusions volontaires, prix du jour. Document du projet `claude/livi-benchmark-finary-revolut.md`.
+- Décision 0012 (réponses du porteur) : MVP sur iPhone seul pour l'épargnant, le foyer et l'investisseur actif, 36 fonctions et 8 outils de back-office ; bêta en juillet 2027, public en octobre 2027 ; formule mensuelle sur le web plus chère que l'annuel ; revenus annexes hors du central ; financement combiné ; aucune rémunération avant mi-2029 ; dépôt à passer en privé (par le porteur).
+- Catalogue recalé et docs générées ; `verifier-docs` sans erreur.
+
 ## 2026-12-11 — Relecture du lot corrigé et nouveaux constats corrigés
 - Ordre : [old/ordres/2026-12-11_0125_relecture-du-lot-corrige-themes-clair-et-pastel-compris.md](../../old/ordres/2026-12-11_0125_relecture-du-lot-corrige-themes-clair-et-pastel-compris.md).
 - Relecture (agent `revue-maquettes`, `docs/qualite/revues/2026-12-11-relecture-corrections-lot-5-dec.md`) : 53 constats corrigés, 11 en partie, 2 régressions ; 27 nouveaux constats, dont 1 bloquant (journal de LiVi IA sur iPhone, MQ-120) ; thèmes Clair et Pastel sans défaut sur 16 cadres ; 20 liens web corrects.

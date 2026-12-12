@@ -57,3 +57,4 @@ L'heure est connue à partir de l'ordre du 6 novembre 2026 à 21 h 18 ; pour les
 | 2026-12-10 | [Relecture des 82 nouveaux écrans par la revue des maquettes et la conformité](ordres/2026-12-10_0540_relecture-des-82-nouveaux-ecrans-par-la-revue-des-maquettes-.md) | 0 fichier(s) archivé(s) |
 | 2026-12-10 | [Corriger le lot du 5 décembre après débat sur les décisions](ordres/2026-12-10_1552_corriger-le-lot-du-5-decembre-apres-debat-sur-les-decisions.md) | 0 fichier(s) archivé(s) |
 | 2026-12-11 | [Relecture du lot corrigé, thèmes Clair et Pastel compris](ordres/2026-12-11_0125_relecture-du-lot-corrige-themes-clair-et-pastel-compris.md) | 0 fichier(s) archivé(s) |
+| 2026-12-12 | [Refonte du dossier pour les financeurs et décisions du 12 décembre](ordres/2026-12-12_1114_refonte-du-dossier-pour-les-financeurs-et-decisions-du-12-de.md) | 0 fichier(s) archivé(s) |

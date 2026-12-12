@@ -3,11 +3,11 @@
   "id": "CPT-01",
   "module": "1. Comptes et import",
   "nom": "Comptes manuels",
-  "description": "Créer un compte de tout type (courant, livret, PEA, assurance-vie, CTO, crypto, PER, prêt, bien) et saisir solde ou opérations.",
+  "description": "Créer un compte de tout type (courant, livret, PEA, assurance-vie, CTO, crypto, PER, prêt, bien) et saisir solde ou opérations, dont dividendes, coupons et intérêts des liquidités.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
-  "contraintes": "Essentiel : 5 comptes (2 sans contribution anonyme, sauf option Confidentialité à vie) ; illimité en Plus.",
+  "priorite": "MVP (oct. 2027)",
+  "contraintes": "Essentiel : 5 comptes pour tous tant que la contribution anonyme n'est pas ouverte (décision 0012) ; ensuite, règle fixée après avis juridique ; illimité en Plus.",
   "dependance": "Aucune"
  },
  {
@@ -17,7 +17,7 @@
   "description": "Importer un relevé CSV ou Excel de n'importe quelle période et de n'importe quelle taille ; préréglage de l'établissement appliqué automatiquement.",
   "surfaces": "web (iPhone : fichier partagé)",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Formats anciens parfois incomplets (ISIN absent, signes inversés) : l'aperçu signale chaque ligne douteuse.",
   "dependance": "Base de modèles CSV en back-office"
  },
@@ -28,7 +28,7 @@
   "description": "Fichier, préréglage et compte de destination → réglages de lecture → correspondance des colonnes → aperçu et doublons → import terminé (nombre d'opérations, période couverte) ; annulation possible en un geste.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Aucune ligne n'entre sans validation ; un import annulé retire exactement ses lignes.",
   "dependance": "Cœur commun TypeScript"
  },
@@ -39,7 +39,7 @@
   "description": "Repère les opérations déjà présentes (même date, montant, libellé proche) entre CSV, synchro et saisie.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Règle prudente : en cas de doute, la ligne est proposée, jamais supprimée d'office. Les doublons sont présentés un par un ; l'utilisateur écarte d'un geste la sélection ou tous les doublons.",
   "dependance": "Aucune"
  },
@@ -50,7 +50,7 @@
   "description": "Quand un fichier n'est reconnu par aucun préréglage, l'utilisateur fait la correspondance une fois et peut l'envoyer (sans données) au back-office.",
   "surfaces": "web",
   "offre": "Essentiel",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Seule la structure (en-têtes, formats) part au back-office, jamais les lignes.",
   "dependance": "File de validation back-office"
  },
@@ -61,7 +61,7 @@
   "description": "Connexion des banques et assurances via un agrégateur agréé (DSP2) ; mise à jour quotidienne.",
   "surfaces": "iPhone, web",
   "offre": "Plus",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Jusqu'à 10 connexions bancaires en Plus ; couverture variable selon les établissements ; reconnexion forte tous les 180 jours selon les banques.",
   "dependance": "Agrégateur : coût par utilisateur connecté (hypothèse 1 €/mois, minimum 250 €/mois)"
  },
@@ -72,7 +72,7 @@
   "description": "Clés d'API en lecture seule (courtiers qui en proposent, plateformes crypto) et adresses publiques de portefeuilles.",
   "surfaces": "iPhone, web",
   "offre": "Plus",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Clés en lecture seule exigées et vérifiées ; les clés restent chiffrées sur l'appareil.",
   "dependance": "Gratuit côté fournisseurs ; maintenance des connecteurs"
  },
@@ -83,7 +83,7 @@
   "description": "Pastille par compte : à jour, en retard, en erreur ; date et source de la dernière mise à jour.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Un compte en erreur n'est jamais compté comme à zéro : sa dernière valeur connue reste affichée avec sa date. Valeur ancienne selon la méthode (décision 0011) : connexion ou clé 3 jours sans mise à jour réussie, relevé ou fichier 31 jours, saisie 90 jours, bien 12 mois sans réévaluation ; un crédit calculé n'est jamais ancien.",
   "dependance": "Aucune"
  },
@@ -94,7 +94,7 @@
   "description": "LiVi IA télécharge les relevés CSV mis à disposition par les établissements reliés et les importe après aperçu.",
   "surfaces": "iPhone, web",
   "offre": "Signature",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Seulement là où l'établissement propose un export accessible à l'utilisateur ; aucun contournement d'authentification forte.",
   "dependance": "Crédits IA"
  },
@@ -105,7 +105,7 @@
   "description": "LiVi IA lit un relevé PDF (assurance-vie, SCPI, épargne salariale) et propose les lignes à importer.",
   "surfaces": "web, iPhone",
   "offre": "Signature",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Chaque ligne extraite passe par l'aperçu ; taux de confiance affiché.",
   "dependance": "Crédits IA (tâche complexe)"
  },
@@ -116,7 +116,7 @@
   "description": "Choisir sa banque, son courtier, son assureur ou sa plateforme dans une liste avec recherche, types et logos ; voir les méthodes disponibles (connexion automatique, clé en lecture, fichier, saisie) ; créer un établissement non répertorié (nom, type, logo ou monogramme) ; fiche d'établissement avec tous ses comptes, sa fraîcheur, la mise à jour et l'import.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Annuaire tenu dans le back-office (BO-28) ; logos en usage nominatif, monogramme à défaut ; un établissement créé par l'utilisateur n'est proposé au back-office qu'avec son accord, sans aucune donnée. Montant d'un établissement : total de tous ses comptes, crédits compris ; chaque compte et chaque crédit est détaillé dans sa fiche. Établissement non listé : import de fichier ou saisie manuelle.",
   "dependance": "Annuaire des établissements (BO-28)"
  },
@@ -127,7 +127,7 @@
   "description": "Chaque établissement a un préréglage de lecture (séparateur, encodage, ligne d'en-têtes, format des dates, séparateurs décimal et des milliers, sens des montants, correspondance des colonnes) appliqué automatiquement ; l'utilisateur peut le modifier pour un fichier et retenir ses réglages comme préréglage personnel.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Préréglages publiés et versionnés depuis le back-office (BO-03) ; le préréglage personnel reste sur l'appareil.",
   "dependance": "Éditeur de modèles CSV (BO-03)"
  },
@@ -135,10 +135,10 @@
   "id": "PAT-01",
   "module": "2. Patrimoine et actifs",
   "nom": "Patrimoine net consolidé",
-  "description": "Actifs moins dettes, par classe, enveloppe, établissement et devise ; évolution depuis la première donnée.",
+  "description": "Actifs moins dettes, par classe, enveloppe, établissement et devise ; évolution depuis la première donnée. Vue « Positions » : un même titre détenu sur plusieurs comptes sur une seule ligne, avec le détail par compte.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Les comptes non à jour sont signalés dans le total.",
   "dependance": "Aucune"
  },
@@ -146,10 +146,10 @@
   "id": "PAT-02",
   "module": "2. Patrimoine et actifs",
   "nom": "Fiche actif",
-  "description": "Position, prix de revient unitaire, plus-value latente et réalisée, frais, dividendes, historique des opérations.",
+  "description": "Position, prix de revient unitaire, plus-value latente et réalisée, frais, dividendes, historique des opérations ; menus adaptés à la classe et à la sous-classe (FIC-01 intégré au MVP).",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Boutons « Ajouter une opération » et « Créer une consigne », jamais « Acheter » ni « Vendre ».",
   "dependance": "Données de marché"
  },
@@ -160,7 +160,7 @@
   "description": "Cours des actions, ETF, fonds et cryptos ; valorisation quotidienne.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Cours différés ou de clôture ; la licence doit autoriser l'affichage aux utilisateurs ; source et fraîcheur sous chaque cours ; valorisation au cours du lieu principal (BO-07).",
   "dependance": "Licence de données de marché"
  },
@@ -171,7 +171,7 @@
   "description": "PEA, PEA-PME, assurance-vie, PER, CTO, livrets réglementés, épargne salariale, avec leurs règles (plafonds, éligibilité PEA).",
   "surfaces": "iPhone, web, back-office",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Règles datées et tenues à jour en back-office ; affichées comme information, pas comme conseil.",
   "dependance": "Back-office"
  },
@@ -182,7 +182,7 @@
   "description": "Bien saisi à la main ; estimation indicative à partir des ventes comparables publiques (DVF).",
   "surfaces": "iPhone, web",
   "offre": "Plus",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Estimation indicative, jamais une expertise ; l'utilisateur garde la main sur la valeur retenue.",
   "dependance": "Données publiques DVF"
  },
@@ -193,7 +193,7 @@
   "description": "Prêt immobilier ou à la consommation avec tableau d'amortissement ; capital restant dû mis à jour chaque mois.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Calcul à partir des conditions saisies ; à rapprocher des relevés.",
   "dependance": "Aucune"
  },
@@ -204,7 +204,7 @@
   "description": "Véhicules, objets de valeur, métaux précieux (quantité en grammes, kilogrammes ou onces troy, valorisée au cours du jour), private equity, crowdfunding, comptes courants d'associés.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Valeur saisie par l'utilisateur, avec date de dernière réévaluation.",
   "dependance": "Aucune"
  },
@@ -215,7 +215,7 @@
   "description": "Comptes en USD, CHF, GBP… convertis au cours du jour, avec effet de change isolé.",
   "surfaces": "iPhone, web",
   "offre": "Plus",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Cours de change de référence quotidiens.",
   "dependance": "Données de change"
  },
@@ -226,7 +226,7 @@
   "description": "Relevés, contrats, avis d'imposition rangés par compte, chiffrés.",
   "surfaces": "iPhone, web",
   "offre": "Plus",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Stockage chiffré de bout en bout ; quota par offre.",
   "dependance": "Stockage"
  },
@@ -237,7 +237,7 @@
   "description": "Rendement pondéré par le temps et rendement pondéré par l'argent, frais, impôts prélevés et dividendes compris.",
   "surfaces": "iPhone, web",
   "offre": "Plus",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Méthode affichée à côté du chiffre ; Essentiel voit la plus-value simple.",
   "dependance": "Cœur commun"
  },
@@ -248,7 +248,7 @@
   "description": "Comparer un portefeuille à un indice choisi par l'utilisateur.",
   "surfaces": "web, iPhone",
   "offre": "Plus",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Comparaison descriptive, sans recommandation de changer de stratégie.",
   "dependance": "Données de marché"
  },
@@ -259,7 +259,7 @@
   "description": "Répartition par pays, secteur et devise, y compris à l'intérieur des ETF quand la composition est disponible.",
   "surfaces": "iPhone, web",
   "offre": "Plus",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Composition des ETF : données sous licence, parfois mensuelles.",
   "dependance": "Licence de composition"
  },
@@ -270,7 +270,7 @@
   "description": "Revenus passés et attendus (dividendes, coupons, loyers, intérêts) par mois.",
   "surfaces": "iPhone, web",
   "offre": "Plus",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Revenus attendus = estimation à partir des derniers versements.",
   "dependance": "Données de marché"
  },
@@ -281,7 +281,7 @@
   "description": "Frais de courtage, de gestion, d'enveloppe et des fonds (frais courants), en euros par an.",
   "surfaces": "web, iPhone",
   "offre": "Plus",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Information descriptive ; frais des fonds selon les documents publiés.",
   "dependance": "Référentiel de frais"
  },
@@ -292,7 +292,7 @@
   "description": "Note libre attachée à une opération ou à un actif (« pourquoi j'ai acheté »).",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Stocké en local avec le reste des données.",
   "dependance": "Aucune"
  },
@@ -303,7 +303,7 @@
   "description": "Projection du patrimoine selon des hypothèses saisies (épargne mensuelle, rendement) ; âge d'indépendance financière.",
   "surfaces": "web, iPhone",
   "offre": "Plus",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Scénarios calculés à partir des hypothèses de l'utilisateur, présentés comme tels.",
   "dependance": "Aucune"
  },
@@ -314,7 +314,7 @@
   "description": "Chaque libellé est rapproché d'un groupe › enseigne › établissement (ex. Lidl, Lidl Bordeaux Bastide) et reçoit la catégorie par défaut de l'enseigne.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Annuaire tenu en back-office ; libellé non reconnu = à catégoriser.",
   "dependance": "Annuaire back-office"
  },
@@ -325,7 +325,7 @@
   "description": "Changer la catégorie d'une enseigne propose de l'appliquer à : cette opération, cet établissement, toute l'enseigne, ou tout le groupe ; aperçu du nombre de lignes et des montants avant validation.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Les opérations catégorisées à la main ne sont jamais écrasées sans le dire.",
   "dependance": "Cœur commun"
  },
@@ -336,7 +336,7 @@
   "description": "Règles par mot-clé, montant ou compte (ex. virement vers PEA = épargne, pas dépense).",
   "surfaces": "web, iPhone",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Ordre de priorité des règles visible et modifiable.",
   "dependance": "Aucune"
  },
@@ -347,7 +347,7 @@
   "description": "Enveloppes mensuelles par catégorie, proposées au premier passage à partir des trois derniers mois de dépenses et ajustables ; suivi en cours de mois, report du solde.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Essentiel : 5 budgets ; illimité en Plus.",
   "dependance": "Aucune"
  },
@@ -358,7 +358,7 @@
   "description": "Repère les prélèvements récurrents, leur coût annuel et les hausses de prix.",
   "surfaces": "iPhone, web",
   "offre": "Plus",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Détection statistique : l'utilisateur confirme chaque abonnement.",
   "dependance": "Aucune"
  },
@@ -366,11 +366,11 @@
   "id": "BUD-06",
   "module": "4. Budget, dépenses et enseignes",
   "nom": "Objectifs d'épargne",
-  "description": "Objectif (montant, date) relié à un ou plusieurs comptes ; effort mensuel nécessaire.",
+  "description": "Objectif (montant, date) relié à un ou plusieurs comptes ou à une partie d'un compte ; effort mensuel nécessaire. Objectif type « épargne de précaution » : nombre de mois de dépenses couverts, calculé sur l'appareil à partir du budget, avec un repère choisi par l'utilisateur.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
-  "contraintes": "Calcul simple, sans rendement supposé sauf choix de l'utilisateur.",
+  "priorite": "MVP (oct. 2027)",
+  "contraintes": "Calcul simple, sans rendement supposé sauf choix de l'utilisateur ; le repère de mois est celui de l'utilisateur, jamais « recommandé ».",
   "dependance": "Aucune"
  },
  {
@@ -380,7 +380,7 @@
   "description": "Dépenses par enseigne et par établissement dans le temps, panier moyen, fréquence.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Calculs locaux uniquement.",
   "dependance": "Aucune"
  },
@@ -391,7 +391,7 @@
   "description": "Signaler qu'un libellé correspond à une autre enseigne ; la suggestion part anonymisée au back-office.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Seul le libellé normalisé est envoyé, sans montant ni date.",
   "dependance": "File de validation back-office"
  },
@@ -402,7 +402,7 @@
   "description": "Diviser une opération en plusieurs catégories (ex. hypermarché : courses + équipement).",
   "surfaces": "iPhone, web",
   "offre": "Plus",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "La somme des parts doit égaler le montant.",
   "dependance": "Aucune"
  },
@@ -413,7 +413,7 @@
   "description": "Relier ses fournisseurs d'électricité, de gaz, d'eau et d'internet pour séparer abonnement et consommation dans le budget et suivre sa consommation dans le temps.",
   "surfaces": "iPhone, web",
   "offre": "Plus",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Connexion seulement avec l'accord de l'utilisateur et là où le fournisseur l'autorise ; constats chiffrés de consommation, aucun conseil en investissement ; offre à confirmer.",
   "dependance": "Partenariats fournisseurs"
  },
@@ -424,7 +424,7 @@
   "description": "Indicateurs clés filtrables par période, compte, enveloppe, membre ou entité ; toutes périodes depuis la première donnée.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Essentiel : graphiques standards ; filtres croisés en Plus.",
   "dependance": "Aucune"
  },
@@ -435,7 +435,7 @@
   "description": "Taux d'épargne, flux entrants et sortants, évolution par catégorie, comparaison d'années, saisonnalité.",
   "surfaces": "web, iPhone",
   "offre": "Plus",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Calculs sur l'appareil.",
   "dependance": "Aucune"
  },
@@ -446,7 +446,7 @@
   "description": "Rapport mensuel ou annuel (patrimoine, performance, dépenses) exportable.",
   "surfaces": "web",
   "offre": "Plus",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Généré sur l'appareil.",
   "dependance": "Aucune"
  },
@@ -457,7 +457,7 @@
   "description": "Résumé en langage clair des variations du mois (ce qui a bougé, pourquoi en chiffres).",
   "surfaces": "iPhone, web",
   "offre": "Signature",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Constats chiffrés uniquement, aucune recommandation.",
   "dependance": "Crédits IA"
  },
@@ -468,7 +468,7 @@
   "description": "Export complet CSV et JSON de toutes les données, à tout moment.",
   "surfaces": "web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Gratuit et sans limite : condition de confiance et obligation de portabilité.",
   "dependance": "Aucune"
  },
@@ -479,7 +479,7 @@
   "description": "Répondre à des questions sur ses propres données (« combien chez Lidl en 2025 ? »), avec les chiffres et leur source.",
   "surfaces": "iPhone, web",
   "offre": "Signature",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Refuse toute demande de conseil d'investissement et l'explique.",
   "dependance": "Crédits IA"
  },
@@ -490,7 +490,7 @@
   "description": "L'utilisateur écrit sa règle (« DCA de 200 € sur l'ETF monde le 5 du mois ») ; LiVi IA la traduit en consigne structurée à valider.",
   "surfaces": "iPhone, web",
   "offre": "Signature",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "La consigne structurée est montrée avant activation ; rien ne s'exécute sans validation.",
   "dependance": "Crédits IA"
  },
@@ -501,7 +501,7 @@
   "description": "Suivi des seuils (stop-loss, prise de bénéfices, prix cible) et alerte quand une condition est remplie.",
   "surfaces": "iPhone, web",
   "offre": "Signature",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Cours différés : l'alerte n'est pas un ordre en temps réel.",
   "dependance": "Données de marché"
  },
@@ -512,7 +512,7 @@
   "description": "Pour les courtiers dotés d'une API d'ordres : LiVi prépare l'ordre, l'utilisateur le valide (Face ID + authentification du courtier), le courtier l'exécute.",
   "surfaces": "iPhone, web",
   "offre": "Signature",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Seulement après avis juridique ; validation ordre par ordre ; ordres natifs du courtier privilégiés (stop, plan d'investissement). En attendant, les maquettes le montrent en aperçu avec la mention « non disponible, soumis à l'avis juridique ».",
   "dependance": "Avis juridique, connecteurs courtiers"
  },
@@ -523,7 +523,7 @@
   "description": "Pour les courtiers sans API (néo-courtiers, banques) : rappel avec le détail de l'ordre à passer soi-même.",
   "surfaces": "iPhone",
   "offre": "Signature",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Aucune transmission : l'utilisateur passe l'ordre dans l'application du courtier.",
   "dependance": "Aucune"
  },
@@ -534,7 +534,7 @@
   "description": "Rappels et préparation des versements programmés et des arbitrages décidés par l'utilisateur (ex. rééquilibrer à 60/40 chaque trimestre).",
   "surfaces": "iPhone, web",
   "offre": "Signature",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Le calcul de l'arbitrage applique la cible de l'utilisateur ; aucune cible proposée par LiVi.",
   "dependance": "Crédits IA"
  },
@@ -545,7 +545,7 @@
   "description": "Calcule le prix de revente qui couvre frais et impôts pour un gain visé : P = PRU + (((g·PRU·q + c)/(1−t)) + f)/q.",
   "surfaces": "iPhone, web",
   "offre": "Plus",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Calcul à partir des paramètres saisis (frais, fiscalité de l'enveloppe).",
   "dependance": "Aucune"
  },
@@ -556,7 +556,7 @@
   "description": "Chaque tâche affiche son coût en crédits et en euros ; total du mois ; performance de vos placements sur 12 mois après la valeur des crédits consommés, avec la période, le signe et la flèche.",
   "surfaces": "iPhone, web",
   "offre": "Signature",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Quota mensuel et plafond quotidien ; au-delà, packs de crédits. Frais de LiVi IA = valeur des crédits consommés (inclus dans l'abonnement) plus packs achetés ; mention « Performance passée de vos placements. Elle ne mesure pas un effet de LiVi IA. » (décision 0011).",
   "dependance": "Mesure à l'appel"
  },
@@ -567,7 +567,7 @@
   "description": "Historique daté de chaque lecture, consigne, alerte et ordre préparé, avec la validation de l'utilisateur.",
   "surfaces": "iPhone, web",
   "offre": "Signature",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Non modifiable ; exportable.",
   "dependance": "Aucune"
  },
@@ -578,7 +578,7 @@
   "description": "Propose une enseigne et une catégorie pour les libellés inconnus, à valider.",
   "surfaces": "iPhone, web",
   "offre": "Signature",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Proposition seulement ; la validation alimente la règle locale.",
   "dependance": "Crédits IA (tâche simple)"
  },
@@ -589,7 +589,7 @@
   "description": "Aide au remplissage de la déclaration des plus-values mobilières à partir des opérations.",
   "surfaces": "web",
   "offre": "Option payante",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "10 € par document, inclus dans Signature ; aide au calcul, à vérifier par l'utilisateur ; pas un conseil fiscal.",
   "dependance": "Moteur fiscal, mise à jour annuelle"
  },
@@ -600,7 +600,7 @@
   "description": "Calcul des plus-values de cession d'actifs numériques selon la méthode française.",
   "surfaces": "web",
   "offre": "Option payante",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "10 € par document, inclus dans Signature ; dépend de la complétude des opérations importées.",
   "dependance": "Moteur fiscal"
  },
@@ -611,7 +611,7 @@
   "description": "Synthèse des dividendes et intérêts perçus hors enveloppe.",
   "surfaces": "web",
   "offre": "Option payante",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "10 € par document, inclus dans Signature.",
   "dependance": "Moteur fiscal"
  },
@@ -622,7 +622,7 @@
   "description": "Estimation de l'assiette immobilière à partir des biens saisis.",
   "surfaces": "web",
   "offre": "Option payante",
-  "priorite": "V3 (2029)",
+  "priorite": "V3 (2030)",
   "contraintes": "Estimation indicative ; règles d'abattement datées.",
   "dependance": "Moteur fiscal"
  },
@@ -633,7 +633,7 @@
   "description": "PEA (versements), livrets, PER (plafond de déduction saisi) : reste à verser.",
   "surfaces": "iPhone, web, back-office",
   "offre": "Plus",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Information ; plafonds tenus à jour en back-office.",
   "dependance": "Back-office"
  },
@@ -644,7 +644,7 @@
   "description": "Jusqu'à 5 membres, patrimoine par membre et commun, comptes joints répartis.",
   "surfaces": "iPhone, web",
   "offre": "Option payante",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Option Famille 30 €/an, sur Plus ou Signature ; chaque membre choisit ce qu'il partage.",
   "dependance": "Relais chiffré temporaire entre membres (décision 0011)"
  },
@@ -655,7 +655,7 @@
   "description": "Partager un compte ou une vue en lecture avec un membre, révocable.",
   "surfaces": "iPhone, web",
   "offre": "Option payante",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Partage chiffré ; révocation immédiate.",
   "dependance": "Synchro chiffrée"
  },
@@ -666,7 +666,7 @@
   "description": "Suivi d'une société : comptes, biens, comptes courants d'associés, part détenue par chaque membre.",
   "surfaces": "web, iPhone",
   "offre": "Option payante",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Option Société 60 €/an par entité ; pas de comptabilité légale.",
   "dependance": "Aucune"
  },
@@ -677,7 +677,7 @@
   "description": "Patrimoine du membre incluant sa quote-part des entités détenues.",
   "surfaces": "web, iPhone",
   "offre": "Option payante",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Quote-part selon les parts saisies.",
   "dependance": "Aucune"
  },
@@ -688,7 +688,7 @@
   "description": "Lien de lecture temporaire vers un professionnel choisi par l'utilisateur : copie chiffrée sur l'appareil, déposée sur un relais chiffré temporaire, clé dans le lien.",
   "surfaces": "web",
   "offre": "Plus",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Durée limitée, journalisé, révocable ; LiVi ne peut pas lire la copie, effacée à l'expiration ou à la révocation (décision 0011).",
   "dependance": "Aucune"
  },
@@ -699,7 +699,7 @@
   "description": "Un professionnel suit les patrimoines que ses clients lui partagent ; marque blanche possible.",
   "surfaces": "web",
   "offre": "Option payante",
-  "priorite": "V3 (2029)",
+  "priorite": "V3 (2030)",
   "contraintes": "Licence B2B ; le client garde la propriété de ses données.",
   "dependance": "Développement dédié"
  },
@@ -710,7 +710,7 @@
   "description": "Données des actifs enregistrées sur l'appareil, chiffrées, déverrouillées par Face ID ou code ; LiVi ne les collecte pas (décision 0011).",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Perte de l'appareil sans sauvegarde = perte des données.",
   "dependance": "Aucune"
  },
@@ -721,8 +721,8 @@
   "description": "Sauvegarde et synchronisation entre appareils et web par un cloud externe choisi par l'utilisateur (Google Drive, OneDrive, iCloud, NAS Ugreen, Synology, Dropbox, kDrive, pCloud, Proton Drive), ou par le serveur LiVi chiffré en option (fichiers CSV importés et saisies manuelles) ; fichier chiffré sur l'appareil, LiVi ne détient pas la clé.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel (cloud externe) ; serveur LiVi : inclus dans Signature, option payante pour Essentiel et Plus",
-  "priorite": "MVP (juil. 2027)",
-  "contraintes": "Clé de récupération à conserver par l'utilisateur ; serveur LiVi activé après acceptation de ses conditions générales, prix réglé dans le back-office (BO-01) ; iCloud seulement sur les appareils Apple (le web et Android passent par un autre cloud, le serveur LiVi ou l'export) ; décision 0011.",
+  "priorite": "MVP (oct. 2027)",
+  "contraintes": "Clé de récupération à conserver par l'utilisateur ; serveur LiVi activé après acceptation de ses conditions générales, prix réglé dans le back-office (BO-01) ; iCloud seulement sur les appareils Apple (le web et Android passent par un autre cloud, le serveur LiVi ou l'export) ; décision 0011. Au MVP : iCloud et un second cloud externe, un seul iPhone écrit ; les autres clouds, la synchronisation entre appareils et l'option serveur LiVi arrivent en V1.5 (décision 0012).",
   "dependance": "Connecteurs des clouds externes ; stockage UE pour l'option serveur"
  },
  {
@@ -732,7 +732,7 @@
   "description": "Fichier de sauvegarde chiffré à garder soi-même.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Gratuit, pour toutes les offres ; secours si aucun cloud n'est relié.",
   "dependance": "Aucune"
  },
@@ -743,7 +743,7 @@
   "description": "2FA sur le compte LiVi (application d'authentification, clés d'accès).",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Obligatoire pour activer la synchronisation et LiVi IA.",
   "dependance": "Aucune"
  },
@@ -754,8 +754,8 @@
   "description": "Choix explicite à l'accueil et dans les réglages ; seules des agrégations calculées sur l'appareil sont envoyées.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
-  "contraintes": "Jamais les données issues de la synchronisation bancaire ; jamais en Plus et Signature ; révocable.",
+  "priorite": "V1.5 (avr. 2028)",
+  "contraintes": "Jamais les données issues de la synchronisation bancaire ; jamais en Plus et Signature ; révocable ; ouverte seulement après l'avis juridique sur le montage (décision 0012).",
   "dependance": "Back-office statistiques"
  },
  {
@@ -765,8 +765,8 @@
   "description": "Paiement unique de 100 € : Essentiel complet sans contribution, à vie.",
   "surfaces": "iPhone, web",
   "offre": "Option payante",
-  "priorite": "MVP (juil. 2027)",
-  "contraintes": "Proposée à égalité avec la contribution et l'offre limitée.",
+  "priorite": "V1.5 (avr. 2028)",
+  "contraintes": "Proposée à égalité avec la contribution et l'offre limitée ; ouverte seulement après l'avis juridique sur le montage (décision 0012).",
   "dependance": "Aucune"
  },
  {
@@ -776,7 +776,7 @@
   "description": "Masque les montants d'un double toucher sur le montant principal, ou automatiquement à l'ouverture (réglage) ; un nouveau double toucher les réaffiche.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Double toucher uniquement, pour éviter un masquage accidentel ; libellé lecteur d'écran « Patrimoine masqué, touchez deux fois pour afficher » ; réglage « Mode discret par défaut » dans Réglages.",
   "dependance": "Aucune"
  },
@@ -787,7 +787,7 @@
   "description": "Effacement des données serveur, résiliation et export en un parcours.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Résiliation de l'abonnement en ligne simple (3 clics).",
   "dependance": "Aucune"
  },
@@ -798,7 +798,7 @@
   "description": "Widget patrimoine (masquable), alertes de compte, de budget, de consigne.",
   "surfaces": "iPhone",
   "offre": "Essentiel",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Contenu des notifications masqué par défaut sur l'écran verrouillé.",
   "dependance": "Aucune"
  },
@@ -806,11 +806,11 @@
   "id": "BO-01",
   "module": "10. Back-office",
   "nom": "Offres et tarifs",
-  "description": "Créer et modifier offres, prix TTC, limites, codes promo, option à vie, prix de l'option serveur LiVi ; tests de prix A/B.",
+  "description": "Créer et modifier offres, prix TTC annuels et mensuels (web), limites, codes promo, option à vie, prix de l'option serveur LiVi ; tests de prix A/B.",
   "surfaces": "back-office",
   "offre": "Interne",
-  "priorite": "MVP (juil. 2027)",
-  "contraintes": "Prix App Store à aligner dans App Store Connect ; un prix modifié ne s'applique qu'aux nouveaux abonnements ; aucun essai gratuit (décisions 0010 et 0011).",
+  "priorite": "MVP (oct. 2027)",
+  "contraintes": "Prix App Store à aligner dans App Store Connect (annuel seul) ; formule mensuelle sur le web seulement ; un prix modifié ne s'applique qu'aux nouveaux abonnements ; aucun essai gratuit (décisions 0010, 0011 et 0012).",
   "dependance": "Stripe, App Store Connect"
  },
  {
@@ -820,7 +820,7 @@
   "description": "Crédits par offre, plafond quotidien, coût en crédits par type de tâche, modèle utilisé par tâche (Haiku ou Sonnet), coupe-circuit global.",
   "surfaces": "back-office",
   "offre": "Interne",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Valeurs par défaut (décision 0011) : Signature 400 crédits par mois et 40 par jour ; traduction d'une consigne 3 crédits, question 2, demande de conseil refusée 1, ordre préparé 1, relevé PDF 2, rapport commenté 2 ; réglables d'après le business model. Alerte si le coût IA moyen dépasse le budget par abonné.",
   "dependance": "API Claude"
  },
@@ -831,7 +831,7 @@
   "description": "Préréglages par établissement : correspondance des colonnes, séparateur, encodage, formats de date (JJ/MM/AAAA, AAAA-MM-JJ, MM/JJ/AAAA…) et de nombre, sens des montants, détection ISIN ; versions, test sur fichier exemple, proposition assistée par IA, publication.",
   "surfaces": "back-office",
   "offre": "Interne",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Fichiers exemples anonymisés ou fictifs uniquement.",
   "dependance": "Cœur commun"
  },
@@ -842,7 +842,7 @@
   "description": "Groupes, enseignes, établissements, alias et motifs de libellé, catégorie par défaut, logos ; fusion ; file des suggestions d'utilisateurs.",
   "surfaces": "back-office",
   "offre": "Interne",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Logos : marques déposées, usage nominatif uniquement.",
   "dependance": "Aucune"
  },
@@ -853,7 +853,7 @@
   "description": "Arbre des catégories par défaut (dont alimentation et courses, restaurants, énergie et eau : électricité, gaz, eau ; internet et téléphone dans les abonnements), traductions, correspondances entre versions ; paramètres du budget proposé (période de référence de trois mois, arrondi à la dizaine).",
   "surfaces": "back-office",
   "offre": "Interne",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Une catégorie supprimée est fusionnée, jamais perdue.",
   "dependance": "Aucune"
  },
@@ -864,7 +864,7 @@
   "description": "État de l'agrégateur et des API courtiers par établissement, taux d'erreur, bandeau d'incident, activation par établissement.",
   "surfaces": "back-office",
   "offre": "Interne",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Aucune.",
   "dependance": "Agrégateur"
  },
@@ -875,7 +875,7 @@
   "description": "Registre des identifiants par ISIN : FIGI, lieux de cotation (MIC, mnémonique, devise), lieu principal de valorisation, codes de l'actif chez chaque source de cours ; éligibilité PEA, opérations sur titres (divisions), corrections ; imports FIRDS (ESMA), OpenFIGI et ISO 10383.",
   "surfaces": "back-office",
   "offre": "Interne",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Contrôles avant publication (clé ISIN, MIC connus du référentiel, lieu principal parmi les lieux de cotation, codes non vides) ; licence de données à respecter.",
   "dependance": "Données de marché"
  },
@@ -886,7 +886,7 @@
   "description": "Recherche par identifiant, offre, remboursements, demandes RGPD, tickets ; diagnostic sans montants envoyé par l'utilisateur, et instantané chiffré temporaire qu'il ouvre au support sur demande.",
   "surfaces": "back-office",
   "offre": "Interne",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "LiVi ne détient pas les données des actifs : aucune donnée financière visible sans instantané ouvert par l'utilisateur (30 minutes, lecture seule, révocable, journalisé ; décision 0011).",
   "dependance": "Outil de support"
  },
@@ -897,7 +897,7 @@
   "description": "Taux de consentement, cellules publiées seulement au-delà d'un seuil de contributeurs, jeux de données livrés, journal.",
   "surfaces": "back-office",
   "offre": "Interne",
-  "priorite": "V3 (2029)",
+  "priorite": "V3 (2030)",
   "contraintes": "Seuil minimal de contributeurs par cellule ; données de synchronisation exclues.",
   "dependance": "Back-office statistiques"
  },
@@ -908,7 +908,7 @@
   "description": "Partenaires agréés uniquement (vérification des registres), textes de transparence, suivi des commissions.",
   "surfaces": "back-office",
   "offre": "Interne",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Aucune plateforme crypto non autorisée ; mention « lien commercial » obligatoire ; liens vers les courtiers du comparatif des lieux (FIC-13) : même format et même rémunération pour chacun, jamais selon la rémunération dans l'ordre d'affichage, activés par la conformité après avis juridique (décision 0008).",
   "dependance": "Contrats partenaires"
  },
@@ -919,7 +919,7 @@
   "description": "Messages dans l'application, accueil, centre d'aide, CGU et politique de confidentialité versionnées, journal des nouveautés ; les annonces de l'accueil se préparent dans l'éditeur promotionnel (BO-29).",
   "surfaces": "back-office",
   "offre": "Interne",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Acceptation des nouvelles versions tracée.",
   "dependance": "Aucune"
  },
@@ -930,7 +930,7 @@
   "description": "Inscriptions, activation, conversion, résiliation, revenu récurrent, revenu par utilisateur, coût d'acquisition par canal, coût IA par abonné, marge brute, cohortes.",
   "surfaces": "back-office",
   "offre": "Interne",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Indicateurs calculés sans données financières individuelles.",
   "dependance": "Outil d'analyse respectueux de la vie privée"
  },
@@ -941,7 +941,7 @@
   "description": "Rôles (administrateur, support, contenu), 2FA obligatoire, journal d'audit, interrupteurs de fonctions, gestion d'incident.",
   "surfaces": "back-office",
   "offre": "Interne",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Principe du moindre privilège.",
   "dependance": "Aucune"
  },
@@ -952,7 +952,7 @@
   "description": "Création des espaces conseillers et marque blanche, facturation B2B.",
   "surfaces": "back-office",
   "offre": "Interne",
-  "priorite": "V3 (2029)",
+  "priorite": "V3 (2030)",
   "contraintes": "Contrat de sous-traitance des données par client B2B.",
   "dependance": "Développement dédié"
  },
@@ -963,7 +963,7 @@
   "description": "Un seul champ pour retrouver positions, transactions, enseignes, comptes et réglages ; tirer vers le bas sur iPhone, ⌘K sur le web.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Recherche exécutée sur l’appareil : rien n’est envoyé au serveur.",
   "dependance": "Index local"
  },
@@ -974,7 +974,7 @@
   "description": "Par nom, ISIN ou mnémonique, avec pastilles par type (actions, fonds et ETP, obligations, crypto, matières premières, dérivés, indices, devises).",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Résultats signalés « différé » selon la licence ; un actif inconnu peut être créé à la main.",
   "dependance": "Référentiel d’actifs, données de marché"
  },
@@ -985,7 +985,7 @@
   "description": "Filtres communs (enveloppe, établissement, devise, membre, poids, plus-value) et filtres propres à la classe (ex. obligations : émetteur, notation, échéance, rendement à maturité, duration, rang).",
   "surfaces": "iPhone, web",
   "offre": "Plus",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Une valeur absente n’est jamais comptée comme zéro ; les filtres sur données tierces affichent leur source.",
   "dependance": "@livi/asset-classes"
  },
@@ -996,7 +996,7 @@
   "description": "Écrans de sélection par classe combinant plusieurs filtres, triables, enregistrables et partageables entre ses appareils.",
   "surfaces": "web, iPhone",
   "offre": "Plus",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Tri de données, jamais une sélection « recommandée » ; disponible selon la licence des données.",
   "dependance": "Données fondamentales sous licence"
  },
@@ -1007,7 +1007,7 @@
   "description": "Jeux de filtres nommés de façon descriptive (grandes capitalisations, rendement du dividende élevé, ETF à frais bas, obligations d’État à moins de 3 ans…).",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Contrôle automatique des noms : aucun « recommandé », « à acheter » ou « opportunité ».",
   "dependance": "@livi/asset-classes"
  },
@@ -1018,7 +1018,7 @@
   "description": "Créer ses propres collections à partir d’une recherche ou d’une liste.",
   "surfaces": "iPhone, web",
   "offre": "Plus",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Stockées avec les données de l’utilisateur (locales, synchronisées chiffrées).",
   "dependance": "Synchro chiffrée"
  },
@@ -1029,7 +1029,7 @@
   "description": "Accueil par classe d’actifs (actions, fonds et ETP, obligations, crypto, matières premières, dérivés) : plus fortes variations, plus échangés, collections, actualités.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Classements factuels (variation, volume) ; aucune mise en avant rémunérée.",
   "dependance": "Données de marché sous licence"
  },
@@ -1040,7 +1040,7 @@
   "description": "Accents, fautes de frappe, synonymes et codes (ISIN, mnémonique, nom court) acceptés.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Aucune.",
   "dependance": "@livi/asset-classes (normaliser)"
  },
@@ -1051,7 +1051,7 @@
   "description": "Historique local des recherches, actifs consultés récemment.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Effaçable en un geste.",
   "dependance": "Index local"
  },
@@ -1062,7 +1062,7 @@
   "description": "Globe qui tourne avec inertie, zoom, étiquettes d’indices (code, variation du jour) posées sur leur place ; couleur de hausse ou de baisse toujours doublée d’un signe et d’une flèche.",
   "surfaces": "iPhone, web, tablette",
   "offre": "Essentiel",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "60 images par seconde visées ; bascule automatique en 2D sur appareil peu puissant ou avec « Réduire les animations ».",
   "dependance": "WebGL (web), Skia ou GL (mobile), @livi/market-data"
  },
@@ -1073,7 +1073,7 @@
   "description": "Vue à plat (projection équirectangulaire) avec les mêmes étiquettes et calques ; vue par défaut sur petit écran si l’utilisateur la choisit.",
   "surfaces": "iPhone, web, tablette",
   "offre": "Essentiel",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Même source de données que le globe.",
   "dependance": "@livi/market-data (projection)"
  },
@@ -1084,7 +1084,7 @@
   "description": "International, Amériques, Europe, Asie-Pacifique, Moyen-Orient et Afrique ; le globe se centre sur la région choisie.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Aucune.",
   "dependance": "@livi/market-data"
  },
@@ -1095,7 +1095,7 @@
   "description": "Ouverte, en pause, fermée, week-end ou fériée, avec l’heure locale et le temps avant l’ouverture ou la clôture.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Jours fériés fournis par le fournisseur de données ; horaires du référentiel à tenir à jour en back-office.",
   "dependance": "@livi/market-data (statut)"
  },
@@ -1106,7 +1106,7 @@
   "description": "Indices, devises, taux d’État à 10 ans, matières premières liées, indicateurs économiques et actualités de la zone.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Données sous licence, fraîcheur affichée.",
   "dependance": "Fournisseurs marché, macro, actualités"
  },
@@ -1117,7 +1117,7 @@
   "description": "Zone euro, France, Allemagne, Royaume-Uni, États-Unis, Japon, Chine, Suisse : PIB, inflation, taux directeur, taux à 10 ans, ventes au détail, chômage, indice des directeurs d’achat, avec variation.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Date de publication affichée pour chaque chiffre.",
   "dependance": "Fournisseur macro"
  },
@@ -1128,7 +1128,7 @@
   "description": "Courbes en base 0 % sur 1 jour, 1 semaine, 1 mois, 6 mois, 1 an, 5 ans ou tout l’historique.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Aucune.",
   "dependance": "Historique des indices"
  },
@@ -1139,7 +1139,7 @@
   "description": "Paires de devises principales et métaux, énergie, agricoles ; convertisseur de devises.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Cours de référence, pas des cours exécutables.",
   "dependance": "Fournisseur marché"
  },
@@ -1150,7 +1150,7 @@
   "description": "Performance du jour, statut des séances, taux à 10 ans, inflation, carte de chaleur des pays.",
   "surfaces": "web, tablette, iPhone",
   "offre": "Plus",
-  "priorite": "V3 (2029)",
+  "priorite": "V3 (2030)",
   "contraintes": "Légende et équivalent textuel obligatoires.",
   "dependance": "Fournisseurs marché et macro"
  },
@@ -1161,7 +1161,7 @@
   "description": "Publications et décisions de banques centrales à venir, par région et par importance.",
   "surfaces": "iPhone, web",
   "offre": "Plus",
-  "priorite": "V3 (2029)",
+  "priorite": "V3 (2030)",
   "contraintes": "Données sous licence.",
   "dependance": "Fournisseur macro"
  },
@@ -1172,7 +1172,7 @@
   "description": "Équivalent textuel complet du globe et de la carte pour les lecteurs d’écran.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Aucune information n’existe seulement sur le globe.",
   "dependance": "Accessibilité"
  },
@@ -1183,7 +1183,7 @@
   "description": "Superpose la répartition géographique du patrimoine de l’utilisateur aux marchés.",
   "surfaces": "iPhone, web",
   "offre": "Plus",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Calcul local ; transparence des fonds selon disponibilité des compositions.",
   "dependance": "INV-03, ANA-02"
  },
@@ -1194,7 +1194,7 @@
   "description": "Onglets adaptés : actions (statistiques, données financières, dividendes), ETF (composition, frais, recouvrement), obligations (caractéristiques, échéancier, rendement et risque), immobilier (estimation, loyers, crédit), crypto (réseau, staking), etc.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Au MVP, aperçu, opérations, consignes et notes ; les onglets de données de marché arrivent avec leur licence.",
   "dependance": "@livi/asset-classes (ongletsFiche)"
  },
@@ -1205,7 +1205,7 @@
   "description": "Intervalles de 1 minute à 1 semaine, types chandeliers, barres, ligne, zone, ligne de base ; échelle en pourcentage, logarithmique ou automatique ; réticule.",
   "surfaces": "iPhone, web",
   "offre": "Plus",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Intraday seulement si la licence le permet ; sinon clôture quotidienne.",
   "dependance": "Données historiques sous licence"
  },
@@ -1216,7 +1216,7 @@
   "description": "Bibliothèque avec recherche : moyennes mobiles, RSI, MACD, bandes de Bollinger, ATR, ADX, Aroon, plus haut et plus bas sur 52 semaines, volumes…",
   "surfaces": "web, iPhone",
   "offre": "Plus",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Calculs descriptifs, aucun signal d’achat ou de vente.",
   "dependance": "Moteur de calcul d’indicateurs"
  },
@@ -1227,7 +1227,7 @@
   "description": "Lignes de tendance, canaux, niveaux horizontaux, Fibonacci, texte, règle de mesure, aimant, verrouillage et masquage.",
   "surfaces": "web, tablette",
   "offre": "Plus",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Dessins enregistrés avec les données de l’utilisateur.",
   "dependance": "Bibliothèque de graphiques"
  },
@@ -1238,7 +1238,7 @@
   "description": "Grille de 2 à 4 graphiques du même actif sur des intervalles différents, réticule synchronisé.",
   "surfaces": "web, tablette",
   "offre": "Plus",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Aucune.",
   "dependance": "FIC-02"
  },
@@ -1249,7 +1249,7 @@
   "description": "Superposer un indice ou un autre actif, en base 0 %.",
   "surfaces": "iPhone, web",
   "offre": "Plus",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Aucune.",
   "dependance": "FIC-02"
  },
@@ -1260,7 +1260,7 @@
   "description": "Cours et volume (ouverture, fourchettes du jour, 52 semaines et 5 ans, bêta, volume moyen, capitalisation, flottant), données par action (BPA, ventes, valeur comptable, flux, dividende), ratios (valorisation, marges, rentabilité).",
   "surfaces": "iPhone, web",
   "offre": "Plus",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Source et date affichées sous chaque bloc.",
   "dependance": "Données fondamentales sous licence"
  },
@@ -1271,7 +1271,7 @@
   "description": "Compte de résultat, bilan, flux de trésorerie, annuels et trimestriels, en graphiques et en tableaux.",
   "surfaces": "iPhone, web",
   "offre": "Plus",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Aucune.",
   "dependance": "Données fondamentales sous licence"
  },
@@ -1282,7 +1282,7 @@
   "description": "Consensus d’analystes et notations d’agences affichés comme données sourcées et datées, désactivables, jamais présentés comme un avis de LiVi ; aucune « suggestion » propre.",
   "surfaces": "iPhone, web",
   "offre": "Plus",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Validation juridique avant activation ; licence de diffusion requise.",
   "dependance": "Avis juridique, fournisseur"
  },
@@ -1293,7 +1293,7 @@
   "description": "Achats, ventes, dividendes, consignes et seuils d’alerte affichés sur la courbe.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Calcul local.",
   "dependance": "FIC-02"
  },
@@ -1304,7 +1304,7 @@
   "description": "Sur le web : composer son écran (graphique, détails de l’actif, actualités, événements, activité, répartition, outils d’analyse) et l’enregistrer.",
   "surfaces": "web",
   "offre": "Plus",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Disposition enregistrée par appareil.",
   "dependance": "Web"
  },
@@ -1315,8 +1315,8 @@
   "description": "Mode par défaut « Meilleur prix » : meilleur prix d'achat (le plus bas) et de vente (le plus haut) parmi les lieux suivis, avec le lieu, la source et la fraîcheur sous le prix. Le patrimoine reste valorisé au cours du lieu principal.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "V1.5 (oct. 2027)",
-  "contraintes": "Information sans exécution : aucun bouton d'achat ou de vente, aucun ordre transmis ; comparaison seulement entre cotations sous licence d'affichage, de même fraîcheur et récentes ; sinon, cours de la seule source disponible.",
+  "priorite": "V2 (2029)",
+  "contraintes": "Information sans exécution : aucun bouton d'achat ou de vente, aucun ordre transmis ; comparaison seulement entre cotations sous licence d'affichage, de même fraîcheur et récentes ; sinon, cours de la seule source disponible ; reporté en V2, sur devis de licence (décision 0012).",
   "dependance": "Bande consolidée européenne (EuroCTP) ou au moins deux sources temps réel sous licence ; BO-07"
  },
  {
@@ -1326,7 +1326,7 @@
   "description": "Pour chaque lieu de cotation de l'ISIN : prix d'achat et de vente, écart, devise, fraîcheur ; tri par prix (le plus bas, le plus haut) ou alphabétique ; courtiers qui donnent accès à chaque lieu d'après leur politique d'exécution, avec leur mode (lieu au choix, routage, contrepartie) ; identifiants de l'actif (ISIN, FIGI, mnémoniques, codes par source).",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Courtiers agréés seulement (MiCA pour la crypto), ordre alphabétique, liens de même format ; liens d'affiliation à rémunération identique avec la mention « Lien commercial », activés seulement après avis juridique (décision 0008) ; le lien ouvre le courtier sans quantité ni sens d'ordre.",
   "dependance": "FIC-12, BO-07, BO-30"
  },
@@ -1337,7 +1337,7 @@
   "description": "Réglage global (Préférences) et par actif (comparatif des lieux) : Meilleur prix (par défaut), un lieu précis (Euronext, Xetra, gettex, Tradegate, LS Exchange, Turquoise…) ou une source (bande consolidée, places, agrégateurs) ; Google Finance et Yahoo Finance listés sous réserve de licence.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Seules les sources sous licence d'affichage sont sélectionnables ; les autres restent visibles, désactivées, avec leur raison ; une source qui perd sa licence retombe sur « Meilleur prix ».",
   "dependance": "BO-30"
  },
@@ -1348,7 +1348,7 @@
   "description": "Par classe, sous-classe, pays, secteur, devise, enveloppe, établissement, membre, niveau de risque.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Au MVP : classe, sous-classe, enveloppe, établissement ; les autres axes en V1.5 (Plus).",
   "dependance": "@livi/core (repartition)"
  },
@@ -1359,7 +1359,7 @@
   "description": "Lignes communes entre les ETF et fonds détenus, part de recouvrement, doublons signalés.",
   "surfaces": "iPhone, web",
   "offre": "Plus",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Selon la disponibilité des compositions ; constat, pas conseil.",
   "dependance": "@livi/core (recouvrement), compositions sous licence"
  },
@@ -1370,7 +1370,7 @@
   "description": "Indice de concentration, dix premières lignes, poids maximal, part du premier émetteur.",
   "surfaces": "iPhone, web",
   "offre": "Plus",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Aucune.",
   "dependance": "@livi/core (herfindahl)"
  },
@@ -1381,7 +1381,7 @@
   "description": "Ce que chaque ligne, classe ou enveloppe a apporté sur la période.",
   "surfaces": "iPhone, web",
   "offre": "Plus",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Méthode affichée.",
   "dependance": "@livi/core"
  },
@@ -1392,7 +1392,7 @@
   "description": "Volatilité, baisse maximale, bêta du portefeuille, période de récupération.",
   "surfaces": "iPhone, web",
   "offre": "Plus",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Mesures passées, présentées comme telles.",
   "dependance": "@livi/core (baisseMaximale)"
  },
@@ -1403,7 +1403,7 @@
   "description": "Matrice de corrélation entre les lignes principales.",
   "surfaces": "web",
   "offre": "Plus",
-  "priorite": "V3 (2029)",
+  "priorite": "V3 (2030)",
   "contraintes": "Historique suffisant requis (affiché sinon).",
   "dependance": "Historique de cours"
  },
@@ -1414,7 +1414,7 @@
   "description": "Effet de crises passées (2008, 2020, 2022) appliqué à la répartition actuelle.",
   "surfaces": "web, iPhone",
   "offre": "Signature",
-  "priorite": "V3 (2029)",
+  "priorite": "V3 (2030)",
   "contraintes": "Simulation descriptive, jamais une prévision.",
   "dependance": "Historique de cours"
  },
@@ -1425,7 +1425,7 @@
   "description": "Montants à déplacer pour revenir à la cible que l’utilisateur a fixée, avec ou sans versement.",
   "surfaces": "iPhone, web",
   "offre": "Plus",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "LiVi ne propose aucune cible.",
   "dependance": "@livi/core (arbitrageVersCible)"
  },
@@ -1436,7 +1436,7 @@
   "description": "Plus-values latentes et réalisées, par lot et par enveloppe, avec la méthode de calcul de l’enveloppe.",
   "surfaces": "iPhone, web",
   "offre": "Plus",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Méthode affichée, à vérifier pour la déclaration.",
   "dependance": "@livi/core"
  },
@@ -1447,7 +1447,7 @@
   "description": "Dividendes, coupons, loyers, intérêts, comparés aux dépenses du foyer.",
   "surfaces": "iPhone, web",
   "offre": "Plus",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Aucune.",
   "dependance": "INV-04, BUD"
  },
@@ -1458,7 +1458,7 @@
   "description": "Coupons, échéances d’obligations, fins de blocage, fins de taux promotionnels, échéances de crédit.",
   "surfaces": "iPhone, web",
   "offre": "Plus",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Aucune.",
   "dependance": "@livi/asset-classes (champs date)"
  },
@@ -1469,7 +1469,7 @@
   "description": "Plusieurs listes, réordonnables, avec colonnes choisies.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Aucune.",
   "dependance": "Référentiel d’actifs"
  },
@@ -1480,7 +1480,7 @@
   "description": "Cours, variation, plus haut ou plus bas sur 52 semaines, volume inhabituel.",
   "surfaces": "iPhone, web",
   "offre": "Plus",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Cours différés : l’alerte n’est pas un ordre.",
   "dependance": "Données de marché, notifications"
  },
@@ -1491,7 +1491,7 @@
   "description": "Seuil de patrimoine, grosse dépense, frais bancaires, fin de taux promotionnel, plafond atteint.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Calcul local.",
   "dependance": "Notifications"
  },
@@ -1502,7 +1502,7 @@
   "description": "Regrouper des positions à sa façon (projet, horizon, enfant).",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Aucune.",
   "dependance": "Aucune"
  },
@@ -1513,7 +1513,7 @@
   "description": "Divisions, regroupements, fusions et changements d’ISIN appliqués automatiquement, avec aperçu.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Référentiel tenu en back-office.",
   "dependance": "BO-07"
  },
@@ -1524,7 +1524,7 @@
   "description": "Changer catégorie, compte ou étiquette de plusieurs opérations à la fois, avec aperçu et annulation.",
   "surfaces": "web, iPhone",
   "offre": "Plus",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Aucune.",
   "dependance": "Aucune"
  },
@@ -1535,7 +1535,7 @@
   "description": "Virements internes et transferts de titres (dont transfert de PEA) sans fausse performance ni fausse dépense.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Rapprochement proposé, validé par l’utilisateur.",
   "dependance": "@livi/core"
  },
@@ -1546,7 +1546,7 @@
   "description": "Détection des versements réguliers réels et rapprochement avec les consignes de DCA.",
   "surfaces": "iPhone, web",
   "offre": "Plus",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Aucune.",
   "dependance": "IA-02"
  },
@@ -1557,7 +1557,7 @@
   "description": "Chronologie des opérations, imports, catégorisations, consignes et alertes.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Local.",
   "dependance": "Aucune"
  },
@@ -1568,7 +1568,7 @@
   "description": "Fil d’actualités filtré sur les positions détenues et surveillées.",
   "surfaces": "iPhone, web",
   "offre": "Plus",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Fournisseur sous licence ; titre, source et date.",
   "dependance": "Fournisseur actualités"
  },
@@ -1579,7 +1579,7 @@
   "description": "Variations fortes, dividendes annoncés, échéances proches de mes positions.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Constats chiffrés uniquement.",
   "dependance": "Données de marché"
  },
@@ -1590,7 +1590,7 @@
   "description": "Résultats, dividendes, assemblées générales des sociétés détenues.",
   "surfaces": "iPhone, web",
   "offre": "Plus",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Aucune.",
   "dependance": "Fournisseur événements"
  },
@@ -1601,7 +1601,7 @@
   "description": "Lire un article dans l’app quand la licence le permet, sinon lien vers la source.",
   "surfaces": "iPhone, web",
   "offre": "Plus",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Respect des droits de reproduction.",
   "dependance": "Fournisseur actualités"
  },
@@ -1612,7 +1612,7 @@
   "description": "Création de compte et connexion « Se connecter avec Apple », adresse masquée acceptée.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Obligatoire dès qu’une connexion tierce (Google) est proposée sur iPhone.",
   "dependance": "Apple Developer"
  },
@@ -1623,7 +1623,7 @@
   "description": "Connexion Google sur iPhone, Android et web.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Aucune donnée Google autre que l’identité.",
   "dependance": "Google Identity"
  },
@@ -1634,7 +1634,7 @@
   "description": "Lien ou code à usage unique, mot de passe facultatif (haché, jamais stocké en clair).",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Limitation des tentatives, liens valables 15 minutes.",
   "dependance": "Service d’e-mail transactionnel"
  },
@@ -1645,7 +1645,7 @@
   "description": "Connexion sans mot de passe par clé d’accès (passkey).",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Aucune.",
   "dependance": "WebAuthn"
  },
@@ -1656,7 +1656,7 @@
   "description": "Liste des appareils connectés, révocation à distance, alerte de nouvelle connexion.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Aucune.",
   "dependance": "API sessions"
  },
@@ -1667,7 +1667,7 @@
   "description": "Lier Apple, Google et e-mail au même compte ; récupération si une méthode est perdue.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Vérification forte avant toute liaison.",
   "dependance": "API identités"
  },
@@ -1678,7 +1678,7 @@
   "description": "Face ID, Touch ID, empreinte Android ou code à l’ouverture et après inactivité.",
   "surfaces": "iPhone",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Délai réglable.",
   "dependance": "Biométrie du système"
  },
@@ -1689,7 +1689,7 @@
   "description": "Apparence (sombre, clair, pastel, système), langue, devise de référence, mode discret, palette daltonisme, réduire les animations et la transparence.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Aucune.",
   "dependance": "Design system"
  },
@@ -1700,7 +1700,7 @@
   "description": "Historique des notifications et réglages par type (alertes, consignes, imports, synchronisations, sécurité, annonces de LiVi), ouvert depuis la cloche de l'en-tête ; une annonce s'y rouvre en fiche consultable.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Contenu masqué sur l’écran verrouillé par défaut. Pastille du nombre de non-lues sur la cloche : masquée à zéro, « 99+ » au-delà, chiffre toujours affiché (jamais la seule couleur), annoncée au lecteur d'écran (« Notifications, 3 non lues »). Au MVP : événements de l'app (consignes, imports, synchronisations, sécurité) ; les annonces arrivent avec USR-12, les alertes avec GES-02 et GES-03, les notifications poussées avec SEC-09.",
   "dependance": "Aucune (notifications poussées : SEC-09)"
  },
@@ -1711,7 +1711,7 @@
   "description": "Depuis l’app : description, capture facultative, journal technique sans données financières, envoyé avec l’accord de l’utilisateur.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Aucune donnée financière dans le journal.",
   "dependance": "BO-19"
  },
@@ -1722,8 +1722,8 @@
   "description": "Après la création du compte et Face ID : présentation des offres Essentiel, Plus et Signature en plein écran, fermeture par une croix pour rester en Essentiel, puis choix de contribution et accueil vide qui invite à ajouter ses établissements.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
-  "contraintes": "La croix et « Continuer avec Essentiel » sont toujours visibles ; aucune offre présélectionnée ; résiliation en trois clics rappelée ; chaque fonction non encore livrée est datée (« dès octobre 2027 », « en 2028 ») et une offre non sortie n'est pas achetable, réglé dans le back-office (BO-01, décision 0009) ; conditions affichées avant l'achat : limite de 5 comptes avec contribution ou 2 sans, crédits IA inclus, renouvellement automatique et lieu de résiliation.",
+  "priorite": "MVP (oct. 2027)",
+  "contraintes": "La croix et « Continuer avec Essentiel » sont toujours visibles ; aucune offre présélectionnée ; résiliation en trois clics rappelée ; chaque fonction non encore livrée est datée (« dès avril 2028 », « en 2029 ») et une offre non sortie n'est pas achetable, réglé dans le back-office (BO-01, décision 0009) ; conditions affichées avant l'achat : limite de 5 comptes avec contribution ou 2 sans, crédits IA inclus, renouvellement automatique et lieu de résiliation. Au MVP, pas d'étape de contribution : elle arrive après l'avis juridique (décision 0012).",
   "dependance": "Offres et tarifs (BO-01)"
  },
  {
@@ -1733,8 +1733,8 @@
   "description": "Achat d'une offre ou d'une option par l'App Store (ou le paiement web) : feuille de récapitulatif avec prix TTC, renouvellement automatique, lieu de résiliation et « Annuler » ; écran de confirmation avec reçu et prochaine échéance ; état de l'offre dans Offres et abonnement (Essentiel, Plus, Signature) ; feuille « Gérer ou résilier » qui explique la résiliation dans les réglages de l'App Store et ce qui change à l'échéance.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
-  "contraintes": "Aucun achat sans récapitulatif ni validation explicite ; résiliation aussi courte que la souscription ; aucune offre présélectionnée ni mise en avant (décision 0005) ; fonctions non livrées datées (décision 0009) ; reçu et échéance toujours affichés.",
+  "priorite": "MVP (oct. 2027)",
+  "contraintes": "Aucun achat sans récapitulatif ni validation explicite ; résiliation aussi courte que la souscription ; aucune offre présélectionnée ni mise en avant (décision 0005) ; fonctions non livrées datées (décision 0009) ; reçu et échéance toujours affichés. App Store : abonnement annuel seul ; web (V1.5) : annuel ou mensuel (Plus 4,99 €, Signature 16,99 € par mois TTC) ; aucun essai (décision 0012).",
   "dependance": "Offres et tarifs (BO-01)"
  },
  {
@@ -1744,7 +1744,7 @@
   "description": "Annonces de LiVi (nouveautés, mises à jour, événements) : bannière sur l'accueil et fiche consultable en feuille, avec texte, images et vidéo ; les annonces restent consultables dans le centre de notifications.",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Une seule bannière visible, par priorité : maintenance, incident, alerte de compte, puis annonce. Fiche ouverte au plus une fois par ouverture de l'app, jamais au premier lancement ni par-dessus une maintenance ou une alerte ; fermeture par la croix, la poignée ou un glissement. Aucune promotion de produit financier ni conseil. Vidéo sans lecture automatique avec le son, sous-titrée ; images avec texte alternatif ; « Réduire les animations » respecté.",
   "dependance": "Éditeur promotionnel (BO-29)"
  },
@@ -1755,7 +1755,7 @@
   "description": "Écran Aide ouvert depuis le profil : recherche dans l'aide, questions fréquentes et documents (conditions d'utilisation, politique de confidentialité, nouveautés) ouverts dans le navigateur intégré, accès à « Signaler un problème ».",
   "surfaces": "iPhone, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Articles et documents administrés dans le back-office (BO-11), versionnés, sans conseil en investissement ; chaque ligne qui quitte l'application l'indique (« En ligne ») ; lisible hors connexion avec la dernière version téléchargée des documents légaux.",
   "dependance": "Contenus et textes légaux (BO-11), signaler un problème (USR-10)"
  },
@@ -1766,7 +1766,7 @@
   "description": "Recherche dans les journaux par niveau, service, version, identifiant pseudonymisé et identifiant de corrélation.",
   "surfaces": "back-office",
   "offre": "Interne",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Aucune donnée financière ni secret dans les journaux ; rétention limitée.",
   "dependance": "Plateforme de journaux"
  },
@@ -1777,7 +1777,7 @@
   "description": "Journal d’audit non modifiable des actions d’administration et des actions sensibles (connexion, liaison, export, suppression), exportable.",
   "surfaces": "back-office",
   "offre": "Interne",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Conservation selon la politique de sécurité.",
   "dependance": "API audit"
  },
@@ -1788,7 +1788,7 @@
   "description": "Erreurs regroupées par signature, fréquence, version, appareil et format d’écran ; lien vers le ticket.",
   "surfaces": "back-office",
   "offre": "Interne",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Données pseudonymisées.",
   "dependance": "Outil de suivi d’erreurs"
  },
@@ -1799,7 +1799,7 @@
   "description": "Chaque code d’erreur avec son message utilisateur en français, l’action proposée et l’historique des versions.",
   "surfaces": "back-office",
   "offre": "Interne",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Ton du design system : clair, sans jargon, sans point d’exclamation.",
   "dependance": "API messages"
  },
@@ -1810,7 +1810,7 @@
   "description": "Créer un ticket depuis une erreur ou un signalement, priorité, statut, lien vers le correctif (synchronisé avec les tickets GitHub).",
   "surfaces": "back-office",
   "offre": "Interne",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Aucune donnée personnelle copiée dans le ticket.",
   "dependance": "GitHub Issues"
  },
@@ -1821,7 +1821,7 @@
   "description": "Drapeaux de fonctionnalité, quotas, limites et corrections ciblées : pour un utilisateur, un segment ou tous, avec motif, durée et journal.",
   "surfaces": "back-office",
   "offre": "Interne",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Double validation pour les ajustements globaux.",
   "dependance": "API drapeaux"
  },
@@ -1832,7 +1832,7 @@
   "description": "Planifié ou immédiat, global ou par fonction, avec message aux utilisateurs et liste blanche des comptes de test.",
   "surfaces": "back-office",
   "offre": "Interne",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Les données locales restent consultables pendant la maintenance.",
   "dependance": "API drapeaux"
  },
@@ -1843,7 +1843,7 @@
   "description": "Comptes de test actifs avec données fictives ; chaque fonctionnalité a un scénario de test d’usage lancé d’un bouton, y compris pendant une maintenance ; résultat journalisé.",
   "surfaces": "back-office, iPhone, web",
   "offre": "Interne",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Jamais sur un compte réel ; données fictives uniquement.",
   "dependance": "Scénarios de test, BO-21"
  },
@@ -1854,7 +1854,7 @@
   "description": "État de l’API, de la base, des files, de l’agrégateur, des données de marché et de l’IA, avec alertes.",
   "surfaces": "back-office",
   "offre": "Interne",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Page de statut publique dérivée.",
   "dependance": "Supervision"
  },
@@ -1865,7 +1865,7 @@
   "description": "Versions d’app en circulation, version minimale exigée, déploiement progressif et retour arrière.",
   "surfaces": "back-office",
   "offre": "Interne",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Aucune.",
   "dependance": "App Store Connect, déploiement API"
  },
@@ -1876,7 +1876,7 @@
   "description": "Places, horaires, jours fériés, indices et zones macro affichés sur la carte.",
   "surfaces": "back-office",
   "offre": "Interne",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Licences respectées.",
   "dependance": "@livi/market-data"
  },
@@ -1887,7 +1887,7 @@
   "description": "Champs, filtres et onglets par classe, publiés par version.",
   "surfaces": "back-office",
   "offre": "Interne",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Toute modification passe par une version et un test.",
   "dependance": "@livi/asset-classes"
  },
@@ -1898,7 +1898,7 @@
   "description": "Consentements, demandes RGPD, journal des ordres préparés et validés, affiliation.",
   "surfaces": "back-office",
   "offre": "Interne",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Accès restreint au rôle conformité.",
   "dependance": "API audit"
  },
@@ -1909,7 +1909,7 @@
   "description": "Banques, néobanques, courtiers, assureurs, plateformes crypto et de financement participatif : nom, type, logo, méthodes disponibles (agrégateur, clé en lecture, fichier, PDF), préréglages d'import associés, état du connecteur ; file des établissements proposés par les utilisateurs ; statut réglementaire affiché tel quel (agrément, enregistrement, autorisation MiCA des plateformes crypto), avec sa source et sa date.",
   "surfaces": "back-office",
   "offre": "Interne",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Logos en usage nominatif ; aucune donnée d'utilisateur dans les propositions.",
   "dependance": "Connecteurs (BO-06), modèles CSV (BO-03)"
  },
@@ -1920,7 +1920,7 @@
   "description": "Prépare et planifie les campagnes : fiche (pop-up) avec texte, images et vidéo, bannière de l'accueil, e-mail au format MJML ou HTML. Aperçu avant publication (iPhone, web, trois thèmes, clients mail courants), ciblage par offre, langue et appareil, période de diffusion, fréquence, envoi de test aux comptes de test.",
   "surfaces": "back-office",
   "offre": "Interne",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Validation par une seconde personne avant publication (rôle contenu puis conformité) ; aucun contenu qui promeut un produit financier ou ressemble à un conseil ; e-mails promotionnels envoyés seulement aux utilisateurs qui l'ont accepté, avec désinscription en un clic ; HTML et MJML nettoyés (aucun script), images hébergées par LiVi ; champs limités (titre de bannière 45 caractères, texte 140) ; journal d'audit BO-16 ; aucune donnée financière dans le ciblage.",
   "dependance": "Contenus (BO-11), rôles (BO-14), audits (BO-16), comptes de test (BO-17)"
  },
@@ -1931,7 +1931,7 @@
   "description": "Sources de cours et état de leur licence (sous licence, à négocier, sous réserve), couverture par lieu, fraîcheur et mention ; courtiers, agrément vérifié, politique d'exécution (lien et date), lieux et modes d'exécution.",
   "surfaces": "back-office",
   "offre": "Interne",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Toute modification journalisée ; un courtier sans agrément vérifié ou sans politique d'exécution publiée n'est pas affiché ; la liste des lieux suit le fichier ISO 10383.",
   "dependance": "BO-07, BO-10, BO-28"
  },
@@ -1942,7 +1942,7 @@
   "description": "Compacte, moyenne, étendue : même contenu, disposition adaptée (une colonne, maître-détail, multi-colonnes).",
   "surfaces": "iPhone, Android, tablette, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Testée sur la matrice d’appareils.",
   "dependance": "Design system"
  },
@@ -1953,7 +1953,7 @@
   "description": "Écran externe étroit, format passeport (externe large), déplié quasi carré ; l’écran suit le pliage sans perdre l’état.",
   "surfaces": "Android",
   "offre": "Essentiel",
-  "priorite": "V2 (2028)",
+  "priorite": "V2 (2029)",
   "contraintes": "Avec la version Android.",
   "dependance": "React Native, matrice d’appareils"
  },
@@ -1964,7 +1964,7 @@
   "description": "Maître-détail, barre latérale, multitâche (écran partagé, fenêtres) sur iPad et tablettes Android.",
   "surfaces": "iPad, tablette Android",
   "offre": "Essentiel",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Aucune.",
   "dependance": "FMT-01"
  },
@@ -1975,7 +1975,7 @@
   "description": "Du petit écran au grand moniteur : grille de 12 colonnes, barre latérale repliable.",
   "surfaces": "web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Aucune.",
   "dependance": "Design system"
  },
@@ -1986,7 +1986,7 @@
   "description": "Graphique plein écran en orientation paysage sur téléphone.",
   "surfaces": "iPhone, Android",
   "offre": "Essentiel",
-  "priorite": "V1.5 (oct. 2027)",
+  "priorite": "V1.5 (avr. 2028)",
   "contraintes": "Aucune.",
   "dependance": "FIC-02"
  },
@@ -1997,7 +1997,7 @@
   "description": "Lecteurs d’écran, tailles de texte dynamiques, contraste vérifié, réduire les animations et la transparence, cibles tactiles de 44 points.",
   "surfaces": "iPhone, Android, web",
   "offre": "Essentiel",
-  "priorite": "MVP (juil. 2027)",
+  "priorite": "MVP (oct. 2027)",
   "contraintes": "Contrôle à chaque version (voir docs/qualite).",
   "dependance": "Design system"
  }
